@@ -1,0 +1,14 @@
+
+:root{color-scheme:light;background:#f9f8f4;color:#1d2b31;font:1rem/1.55 system-ui,sans-serif}
+body{max-width:65rem;margin:auto;padding:1.2rem}
+header{border-bottom:2px solid #1c625c;padding:1rem 0}
+h1,h2{font-family:Georgia,serif;line-height:1.17}
+h1{font-size:clamp(2rem,6vw,3rem);margin:.55rem 0}
+h2{margin:2rem 0 .6rem}
+p{max-width:70ch}.source{font-size:.9rem;font-weight:750;color:#583909;background:#f3e7cc;padding:.55rem .75rem}
+img{display:block;width:100%;height:auto;border:1px solid #918d85;border-radius:.35rem}
+figure{margin:1rem 0 1.6rem}figcaption{margin-top:.4rem}
+ul{padding:0;list-style:none}li{border-top:1px solid #9ca5a1;padding:1rem 0}
+li p{margin:.25rem 0}.verdict{color:#31504e;font-weight:700;overflow-wrap:anywhere}
+a{color:#174f63;text-underline-offset:.18em}a:focus-visible{outline:3px solid #6e4700;outline-offset:3px}
+footer{border-top:1px solid #9ca5a1;margin-top:1.25rem;padding:1rem 0}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>ACCESSPROOF · Recorded Evidence Showcase</title>
+<link rel="stylesheet" href="showcase.css">
+</head>
+<body>
+<main>
+<header>
+<p class="source">RECORDED EVIDENCE SHOWCASE — NOT LIVE EXECUTION</p>
+<h1>ACCESSPROOF V2.2</h1>
+<p>Review captured keyboard investigations from four registered synthetic WCAG 2.1.1 fixtures.</p>
+</header>
+<figure>
+<img src="studio-recorded.png" width="1440" height="900" alt="ACCESSPROOF displaying the recorded disclosure-route example with the keyboard path, objective and matched replay.">
+<figcaption>Production screenshot of the studio’s recorded mode for fixture C.</figcaption>
+</figure>
+<section aria-labelledby="cases"><h2 id="cases">Recorded investigations</h2><ul><li><strong>A · Standard save</strong><p class="verdict">NO_ISSUE_OBSERVED · 4 keyboard actions · Replay matched</p><p>A keyboard sequence completes the objective and matches replay.</p><a href="A.html">Read report A</a> · <a href="A.json">View evidence JSON A</a></li><li><strong>B · Pointer reference</strong><p class="verdict">INCONCLUSIVE · 10 keyboard actions · Replay matched</p><p>The tested keyboard path stayed pending. The isolated pointer context completed. Other keyboard paths remain unknown.</p><a href="B.html">Read report B</a> · <a href="B.json">View evidence JSON B</a></li><li><strong>C · Disclosure route</strong><p class="verdict">NO_ISSUE_OBSERVED · 6 keyboard actions · Replay matched</p><p>The keyboard path opens a disclosure and reaches an alternate save control.</p><a href="C.html">Read report C</a> · <a href="C.json">View evidence JSON C</a></li><li><strong>D · Unspecified setup</strong><p class="verdict">INCONCLUSIVE · 0 keyboard actions · Replay unavailable</p><p>The scope gate abstains before browser execution and inference.</p><a href="D.html">Read report D</a> · <a href="D.json">View evidence JSON D</a></li></ul></section>
+<footer><p>This static showcase serves screenshots and captured evidence. Run the workspace locally for live investigations.</p>
+<a href="https://github.com/bssd874/accessproof">Source and local Windows setup</a></footer>
+</main>
+</body></html>

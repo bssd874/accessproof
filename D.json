@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.6",
+  "run_id": "25615077-fdcb-4442-a9fa-30912600b34c",
+  "timestamp": "2026-12-12T17:19:48.327618Z",
+  "claim": {
+    "claim_id": "synthetic-D-keyboard",
+    "source_excerpt": "Synthetic ACR excerpt: The setup process supports keyboard access.",
+    "criterion_id": "2.1.1",
+    "product_version": "1.0",
+    "scope": "D",
+    "exceptions": [],
+    "task_description": "Complete the unspecified setup.",
+    "success_assertion": "UNSPECIFIED",
+    "reviewer_confirmation": {
+      "reviewer": "Engineering confirmation of synthetic claim interpretation",
+      "interpretation_confirmed": true
+    }
+  },
+  "fixture": {
+    "fixture_id": "D",
+    "version": "1.0",
+    "sha256": "ec66aa087964a46c72f489dcb6df4d2e215c417ba408d6cc7af513629189b5ff"
+  },
+  "planner": "ollama/accessproof-gemma4b:latest",
+  "action_limit": 10,
+  "time_limit_s": 60.0,
+  "duration_s": 0.0,
+  "browser_version": null,
+  "termination": "UNSUPPORTED_CLAIM",
+  "verdict": "INCONCLUSIVE",
+  "reason": "UNSUPPORTED_CLAIM",
+  "failure_detail": null,
+  "original": null,
+  "replay": null,
+  "pointer_reference": null,
+  "potential_blocker": null,
+  "observations": [],
+  "limitations": [
+    "Keyboard exploration was bounded. Untried paths remain unknown.",
+    "The body digest identifies one received HTML response."
+  ],
+  "model_replies": []
+}
