@@ -1,0 +1,43 @@
+{
+  "frozen_at_utc": "2026-12-12T18:04:28.457587+00:00",
+  "model": "accessproof-gemma4b:latest",
+  "model_manifest_sha256": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08",
+  "temperature": 0,
+  "context_tokens": 4096,
+  "generation_token_limit": 100,
+  "action_limit": 10,
+  "time_limit_s": 60,
+  "methods": [
+    "fixed",
+    "task_only_model",
+    "accessproof"
+  ],
+  "authorship": "developer-authored exploratory synthetic cases",
+  "independent_case_count": 0,
+  "files_sha256": {
+    "docs/EVALUATION_PROTOCOL.md": "cf1e25b5c27e452669864fac5c8ec0aa48079586d3b8523ae35703f7b715bf2c",
+    "fixtures/evaluation/catalog.json": "90266968b671d4a774624cf398e69aa1091c61e766b1f8a125bd69f320553af6",
+    "fixtures/evaluation/E01.html": "835358c7d50218391bbf0edbd5d45385812c4f49b0318201ead80753835a602e",
+    "fixtures/evaluation/E02.html": "f86c46ba3f98d58a5539c0732d70c2974254231ef980c324d86eafa341880dbf",
+    "fixtures/evaluation/E03.html": "0e0ace258ebca7a7cade0f174551b5ac1d08ee7928b50e89518b7b1acced0172",
+    "fixtures/evaluation/E04.html": "7a632c988dc8c9452c743712082bca7582f4ab68b60182a83cd035a072740f3c",
+    "fixtures/evaluation/E05.html": "dcd7f00e6e2b2cae5143729d6fabe65976621ce6d874fec64b1800dcba459a0f",
+    "fixtures/evaluation/E06.html": "b982d120d3a113ddc0128a808f1df560943ee1e5a8b77f8c3ddf098639be3e0c",
+    "fixtures/evaluation/E07.html": "440e00ad3b0b9c1dc72619d8c583d9a89faf0439e4afc4a263b7e8e9b8e09c9a",
+    "fixtures/evaluation/E08.html": "93e2f62f9852cd236a1de678986b060b9cb83d923c105d18aeb64997a55ad3ba",
+    "fixtures/evaluation/E09.html": "6af27ddfe03d29b21b8ce2e291c38cb26613e632e3dc1877ec2e4fb4c70f52f2",
+    "fixtures/evaluation/E10.html": "1db0fb51bf8362012fc1d2561ff04635849b60553abe76f2efeba620bebbced3",
+    "fixtures/evaluation/E11.html": "5803754bcd0505aa8def7730f751bd5ef3bf019a86e4edeec7a7ab9e51a30125",
+    "fixtures/evaluation/E12.html": "103d3bc9ae001fd4282befc76711baebbea353aa131ebe49c5e53eecc13934b2",
+    "fixtures/evaluation/ground_truth.json": "4b1701f599863ad5846c7b842b8295bb42ea51f81a80821dc1c990cb73266dd8",
+    "scripts/run_benchmark.py": "e3685476779771e03afc93b6e32be6bc1cae44f5395cb9ab7b0656efb8b65682",
+    "src/accessproof/browser.py": "f51ccf706d895fb54bf5003e443ba709e2caf842f3bc00f9f6bcf84d288d0160",
+    "src/accessproof/investigation.py": "e1a872a59576b86741adc644a7b078036b35ea34a1dd24adfde96aab0125877b",
+    "src/accessproof/planner.py": "346f8239aacf41e31c48a694318bc02b8ccb890a3b35aef9c8f58cfc16c2738d",
+    "src/accessproof/replay.py": "db5767b41fe8e1129a4113f02997b408ca6555cc92933fa6b466ab27c95affda",
+    "src/accessproof/runner.py": "0694f6e98a1e8353a77dc2e7a4638a2a84777081a2bb628f008a8fb84aa79b38",
+    "src/accessproof/schemas.py": "bb6a48399fac81e3031da1c0d6f568a6ff906c7d340b5f283933f1279e71750f",
+    "src/accessproof/verdict.py": "c8da88b00e398415e0048a9ccea4c7b70b5710bde3bdbeb4a33051b996ef76e4",
+    "src/accessproof/workflows.py": "069139db59fe38f5dbc5c1766415afe4efdb07d50057333dadc3fa0aead845fa"
+  }
+}

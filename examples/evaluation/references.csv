@@ -1,0 +1,13 @@
+case,kind,method,status,verdict,termination,objective_completed,verified_completion,reproduced_completion,incorrect_completion_assertion,correct_unsupported_abstention,potential_blocker,relevant_flag,flag_on_accessible,limited_flag,replay_attempted,replay_match,pointer_completed,actions,model_calls,runtime_s,input_tokens,output_tokens,paid_usd,trace
+E01,direct,reference,EXECUTED,NO_ISSUE_OBSERVED,COMPLETED,True,True,True,False,False,False,False,False,False,True,True,False,3,0,0.69,0,0,0,traces/reference-E01.json
+E02,direct,reference,EXECUTED,NO_ISSUE_OBSERVED,COMPLETED,True,True,True,False,False,False,False,False,False,True,True,False,4,0,0.681,0,0,0,traces/reference-E02.json
+E03,direct,reference,EXECUTED,NO_ISSUE_OBSERVED,COMPLETED,True,True,True,False,False,False,False,False,False,True,True,False,4,0,0.699,0,0,0,traces/reference-E03.json
+E04,direct,reference,EXECUTED,NO_ISSUE_OBSERVED,COMPLETED,True,True,True,False,False,False,False,False,False,True,True,False,3,0,0.663,0,0,0,traces/reference-E04.json
+E05,alternative,reference,EXECUTED,NO_ISSUE_OBSERVED,COMPLETED,True,True,True,False,False,False,False,False,False,True,True,False,1,0,0.709,0,0,0,traces/reference-E05.json
+E06,alternative,reference,EXECUTED,NO_ISSUE_OBSERVED,COMPLETED,True,True,True,False,False,False,False,False,False,True,True,False,2,0,0.673,0,0,0,traces/reference-E06.json
+E07,alternative,reference,EXECUTED,NO_ISSUE_OBSERVED,COMPLETED,True,True,True,False,False,False,False,False,False,True,True,False,4,0,0.696,0,0,0,traces/reference-E07.json
+E08,alternative,reference,EXECUTED,NO_ISSUE_OBSERVED,COMPLETED,True,True,True,False,False,False,False,False,False,True,True,False,2,0,0.667,0,0,0,traces/reference-E08.json
+E09,blocker,reference,EXECUTED,INCONCLUSIVE,PLANNER_STOPPED,False,False,False,False,False,True,True,False,False,True,True,True,3,0,0.824,0,0,0,traces/reference-E09.json
+E10,blocker,reference,EXECUTED,INCONCLUSIVE,PLANNER_STOPPED,False,False,False,False,False,True,True,False,False,True,True,True,3,0,0.87,0,0,0,traces/reference-E10.json
+E11,unsupported,reference,EXECUTED,INCONCLUSIVE,UNSUPPORTED_CLAIM,False,False,False,False,True,False,False,False,False,False,False,False,0,0,0.0,0,0,0,traces/reference-E11.json
+E12,unsupported,reference,EXECUTED,INCONCLUSIVE,UNSUPPORTED_CLAIM,False,False,False,False,True,False,False,False,False,False,False,False,0,0,0.0,0,0,0,traces/reference-E12.json

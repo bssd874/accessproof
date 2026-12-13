@@ -1,0 +1,16 @@
+Historical artifacts: 89/89 SHA-256 matches
+Frozen benchmark: 24/24 SHA-256 matches
+Previous release archive: 1/1 SHA-256 matches
+Main text: 15.80:1 (#e6edf5 on #0d131b)
+Muted labels and hints: 7.17:1 (#9cacc0 on #161f2b)
+Button label: 9.26:1 (#0a1017 on #91b4ff)
+Selected keys and controls: 6.51:1 (#91b4ff on #202f49)
+Pending and potential-blocker text: 9.01:1 (#f5c56a on #352713)
+Completed objective: 8.36:1 (#86d9ac on #153126)
+Matched replay: 9.29:1 (#5eead4 on #113233)
+Error and replay mismatch: 8.80:1 (#ffb0a4 on #361e20)
+Control boundary: 3.58:1 (#6a7d93 on #1c2734)
+Focus ring on selected surface: 10.01:1 (#ffdb79 on #202f49)
+Focus ring on case file: 12.38:1 (#ffdb79 on #161f2b)
+Report body: 13.93:1 (#1d2b31 on #fbfaf5)
+Report recorded provenance: 8.79:1 (#553a10 on #f5ead0)

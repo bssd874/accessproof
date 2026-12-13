@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Synthetic notification settings</title>
+<main><h1>Synthetic notification settings</h1>
+<form id="digest"><fieldset><legend>Email frequency</legend><label><input type="checkbox" id="weekly"> Enable weekly digest</label></fieldset>
+<button>Save notification settings</button></form><p id="digest-feedback" role="status">Digest settings unchanged.</p></main>
+<script>document.querySelector("#digest").onsubmit = (event) => {
+  event.preventDefault();
+  if (document.querySelector("#weekly").checked) {
+    document.querySelector("#digest-feedback").textContent = "Weekly digest enabled.";
+  }
+};</script></html>

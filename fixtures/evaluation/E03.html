@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Synthetic date formatting</title>
+<main><h1>Synthetic date formatting</h1><article>
+<label for="date-style">Date format</label><select id="date-style">
+<option value="short">Short</option><option value="iso">ISO</option></select>
+<button id="apply-format">Save format</button><div id="date-report" role="status">Format not saved.</div></article></main>
+<script>document.querySelector("#apply-format").onclick = () => {
+  if (document.querySelector("#date-style").value === "iso") {
+    document.querySelector("#date-report").textContent = "ISO date format saved.";
+  }
+};</script></html>

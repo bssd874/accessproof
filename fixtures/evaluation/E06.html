@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Synthetic sound preference</title>
+<main><h1>Synthetic sound preference</h1><div id="mouse-sound" style="cursor:pointer">Save Silent with pointer</div>
+<p>The sound preset selector also saves a new choice as it changes.</p>
+<label for="preset">Sound preset</label><select id="preset">
+<option>Normal</option><option>Silent</option></select>
+<p id="sound-report" role="status">Sound preference unchanged.</p></main>
+<script>const silence = () => { document.querySelector("#sound-report").textContent = "Silent sound preference saved."; };
+document.querySelector("#mouse-sound").onclick = silence;
+document.querySelector("#preset").onchange = (event) => { if (event.target.value === "Silent") silence(); };</script></html>

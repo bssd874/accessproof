@@ -1,0 +1,8 @@
+* text=auto eol=lf
+# Keep release and benchmark data byte-identical across platforms.
+src/accessproof/** -text
+fixtures/** -text
+scripts/** -text
+tests/** -text
+examples/** -text
+docs/EVALUATION_PROTOCOL.md -text

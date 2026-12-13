@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Synthetic interface language</title>
+<main><h1>Synthetic interface language</h1><span id="mouse-language" style="cursor:pointer">Quick save English</span>
+<button id="language-options" aria-controls="locale-panel" aria-expanded="false">Open language actions</button>
+<section id="locale-panel" hidden><h2>Language actions</h2><button id="apply-english">Save English</button></section>
+<footer id="language-report" role="status">Language unsaved.</footer></main>
+<script>const save = () => { document.querySelector("#language-report").textContent = "English interface language saved."; };
+document.querySelector("#mouse-language").onclick = save;
+document.querySelector("#apply-english").onclick = save;
+document.querySelector("#language-options").onclick = (event) => {
+  document.querySelector("#locale-panel").hidden = false;
+  event.currentTarget.setAttribute("aria-expanded", "true");
+};</script></html>

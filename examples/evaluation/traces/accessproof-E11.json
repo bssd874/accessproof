@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.6",
+  "run_id": "35ce3782-357c-455d-b824-bf42b76e0bc1",
+  "timestamp": "2026-12-12T18:06:26.103096Z",
+  "claim": {
+    "claim_id": "synthetic-E11-keyboard",
+    "source_excerpt": "Synthetic claim: the named preference workflow provides keyboard operation.",
+    "criterion_id": "2.1.1",
+    "product_version": "1.0",
+    "scope": "E11",
+    "exceptions": [],
+    "task_description": "Prepare synchronization for use.",
+    "success_assertion": "UNSPECIFIED",
+    "reviewer_confirmation": {
+      "reviewer": "Synthetic evaluation scope",
+      "interpretation_confirmed": true
+    }
+  },
+  "fixture": {
+    "fixture_id": "E11",
+    "version": "1.0",
+    "sha256": "5803754bcd0505aa8def7730f751bd5ef3bf019a86e4edeec7a7ab9e51a30125"
+  },
+  "planner": "ollama/accessproof-gemma4b:latest",
+  "action_limit": 10,
+  "time_limit_s": 60.0,
+  "duration_s": 0.0,
+  "browser_version": null,
+  "termination": "UNSUPPORTED_CLAIM",
+  "verdict": "INCONCLUSIVE",
+  "reason": "UNSUPPORTED_CLAIM",
+  "failure_detail": null,
+  "original": null,
+  "replay": null,
+  "pointer_reference": null,
+  "potential_blocker": null,
+  "observations": [],
+  "limitations": [
+    "Keyboard exploration was bounded. Untried paths remain unknown.",
+    "The body digest identifies one received HTML response."
+  ],
+  "model_replies": []
+}

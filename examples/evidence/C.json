@@ -1,0 +1,456 @@
+{
+  "schema_version": "0.6",
+  "run_id": "9a43b936-7a75-459d-bce7-49c944fb35c6",
+  "timestamp": "2026-12-12T17:19:48.322009Z",
+  "claim": {
+    "claim_id": "synthetic-C-keyboard",
+    "source_excerpt": "Synthetic ACR excerpt: Users can save preferences with a keyboard.",
+    "criterion_id": "2.1.1",
+    "product_version": "1.0",
+    "scope": "C",
+    "exceptions": [],
+    "task_description": "Save the preferences.",
+    "success_assertion": "PREFERENCE_SAVED",
+    "reviewer_confirmation": {
+      "reviewer": "Engineering confirmation of synthetic claim interpretation",
+      "interpretation_confirmed": true
+    }
+  },
+  "fixture": {
+    "fixture_id": "C",
+    "version": "1.0",
+    "sha256": "cce3ff91278f82d837e4c142a706efecd0126562e9e285a678ae48ed3e9ff12d"
+  },
+  "planner": "ollama/accessproof-gemma4b:latest",
+  "action_limit": 10,
+  "time_limit_s": 60.0,
+  "duration_s": 3.351,
+  "browser_version": "160.0.8195.19",
+  "termination": "COMPLETED",
+  "verdict": "NO_ISSUE_OBSERVED",
+  "reason": "The scoped assertion succeeded on keyboard input and replay.",
+  "failure_detail": null,
+  "original": {
+    "fixture": {
+      "fixture_id": "C",
+      "version": "1.0",
+      "sha256": "cce3ff91278f82d837e4c142a706efecd0126562e9e285a678ae48ed3e9ff12d"
+    },
+    "resource": {
+      "sha256": "cce3ff91278f82d837e4c142a706efecd0126562e9e285a678ae48ed3e9ff12d",
+      "size_bytes": 803
+    },
+    "initial": {
+      "timestamp": "2026-12-12T17:19:45.489178Z",
+      "fixture_marker": "fixture-C",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic fixture C · Preferences\n\nSave preferences now\n\nMore saving options\n\nPreferences pending.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic fixture C · Preferences\" [level=1]\n  - paragraph: Save preferences now\n  - group: More saving options\n  - status: Preferences pending.",
+      "assertion_text": "Preferences pending.",
+      "completed": false,
+      "reference_control_id": "",
+      "reference_control_label": "",
+      "reference_control_visible": false,
+      "reference_control_tab_index": null
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T17:19:45.908466Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T17:19:45.916656Z",
+          "fixture_marker": "fixture-C",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic fixture C · Preferences\n\nSave preferences now\n\nMore saving options\n\nPreferences pending.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic fixture C · Preferences\" [level=1]\n  - paragraph: Save preferences now\n  - group: More saving options\n  - status: Preferences pending.",
+          "assertion_text": "Preferences pending.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T17:19:46.316028Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T17:19:46.322277Z",
+          "fixture_marker": "fixture-C",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic fixture C · Preferences\n\nSave preferences now\n\nMore saving options\n\nPreferences pending.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic fixture C · Preferences\" [level=1]\n  - paragraph: Save preferences now\n  - group: More saving options\n  - status: Preferences pending.",
+          "assertion_text": "Preferences pending.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T17:19:46.724906Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T17:19:46.731125Z",
+          "fixture_marker": "fixture-C",
+          "focus": {
+            "tag": "SUMMARY",
+            "element_id": "options",
+            "label": "More saving options",
+            "expanded": false
+          },
+          "visible_text": "Synthetic fixture C · Preferences\n\nSave preferences now\n\nMore saving options\n\nPreferences pending.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic fixture C · Preferences\" [level=1]\n  - paragraph: Save preferences now\n  - group: More saving options\n  - status: Preferences pending.",
+          "assertion_text": "Preferences pending.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T17:19:47.149317Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T17:19:47.164583Z",
+          "fixture_marker": "fixture-C",
+          "focus": {
+            "tag": "SUMMARY",
+            "element_id": "options",
+            "label": "More saving options",
+            "expanded": true
+          },
+          "visible_text": "Synthetic fixture C · Preferences\n\nSave preferences now\n\nMore saving options\nSave preferences\n\nPreferences pending.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic fixture C · Preferences\" [level=1]\n  - paragraph: Save preferences now\n  - group:\n    - text: More saving options\n    - button \"Save preferences\"\n  - status: Preferences pending.",
+          "assertion_text": "Preferences pending.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T17:19:47.649209Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T17:19:47.655788Z",
+          "fixture_marker": "fixture-C",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "alternative-save",
+            "label": "Save preferences",
+            "expanded": null
+          },
+          "visible_text": "Synthetic fixture C · Preferences\n\nSave preferences now\n\nMore saving options\nSave preferences\n\nPreferences pending.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic fixture C · Preferences\" [level=1]\n  - paragraph: Save preferences now\n  - group:\n    - text: More saving options\n    - button \"Save preferences\"\n  - status: Preferences pending.",
+          "assertion_text": "Preferences pending.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T17:19:48.062972Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T17:19:48.069483Z",
+          "fixture_marker": "fixture-C",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "alternative-save",
+            "label": "Save preferences",
+            "expanded": null
+          },
+          "visible_text": "Synthetic fixture C · Preferences\n\nSave preferences now\n\nMore saving options\nSave preferences\n\nPreferences saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic fixture C · Preferences\" [level=1]\n  - paragraph: Save preferences now\n  - group:\n    - text: More saving options\n    - button \"Save preferences\"\n  - status: Preferences saved.",
+          "assertion_text": "Preferences saved.",
+          "completed": true,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "replay": {
+    "fixture": {
+      "fixture_id": "C",
+      "version": "1.0",
+      "sha256": "cce3ff91278f82d837e4c142a706efecd0126562e9e285a678ae48ed3e9ff12d"
+    },
+    "resource": {
+      "sha256": "cce3ff91278f82d837e4c142a706efecd0126562e9e285a678ae48ed3e9ff12d",
+      "size_bytes": 803
+    },
+    "initial": {
+      "timestamp": "2026-12-12T17:19:48.177751Z",
+      "fixture_marker": "fixture-C",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic fixture C · Preferences\n\nSave preferences now\n\nMore saving options\n\nPreferences pending.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic fixture C · Preferences\" [level=1]\n  - paragraph: Save preferences now\n  - group: More saving options\n  - status: Preferences pending.",
+      "assertion_text": "Preferences pending.",
+      "completed": false,
+      "reference_control_id": "",
+      "reference_control_label": "",
+      "reference_control_visible": false,
+      "reference_control_tab_index": null
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T17:19:48.177806Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T17:19:48.185418Z",
+          "fixture_marker": "fixture-C",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic fixture C · Preferences\n\nSave preferences now\n\nMore saving options\n\nPreferences pending.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic fixture C · Preferences\" [level=1]\n  - paragraph: Save preferences now\n  - group: More saving options\n  - status: Preferences pending.",
+          "assertion_text": "Preferences pending.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T17:19:48.185482Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T17:19:48.191562Z",
+          "fixture_marker": "fixture-C",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic fixture C · Preferences\n\nSave preferences now\n\nMore saving options\n\nPreferences pending.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic fixture C · Preferences\" [level=1]\n  - paragraph: Save preferences now\n  - group: More saving options\n  - status: Preferences pending.",
+          "assertion_text": "Preferences pending.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T17:19:48.191611Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T17:19:48.195949Z",
+          "fixture_marker": "fixture-C",
+          "focus": {
+            "tag": "SUMMARY",
+            "element_id": "options",
+            "label": "More saving options",
+            "expanded": false
+          },
+          "visible_text": "Synthetic fixture C · Preferences\n\nSave preferences now\n\nMore saving options\n\nPreferences pending.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic fixture C · Preferences\" [level=1]\n  - paragraph: Save preferences now\n  - group: More saving options\n  - status: Preferences pending.",
+          "assertion_text": "Preferences pending.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T17:19:48.195985Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T17:19:48.203932Z",
+          "fixture_marker": "fixture-C",
+          "focus": {
+            "tag": "SUMMARY",
+            "element_id": "options",
+            "label": "More saving options",
+            "expanded": true
+          },
+          "visible_text": "Synthetic fixture C · Preferences\n\nSave preferences now\n\nMore saving options\nSave preferences\n\nPreferences pending.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic fixture C · Preferences\" [level=1]\n  - paragraph: Save preferences now\n  - group:\n    - text: More saving options\n    - button \"Save preferences\"\n  - status: Preferences pending.",
+          "assertion_text": "Preferences pending.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T17:19:48.203978Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T17:19:48.208175Z",
+          "fixture_marker": "fixture-C",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "alternative-save",
+            "label": "Save preferences",
+            "expanded": null
+          },
+          "visible_text": "Synthetic fixture C · Preferences\n\nSave preferences now\n\nMore saving options\nSave preferences\n\nPreferences pending.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic fixture C · Preferences\" [level=1]\n  - paragraph: Save preferences now\n  - group:\n    - text: More saving options\n    - button \"Save preferences\"\n  - status: Preferences pending.",
+          "assertion_text": "Preferences pending.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T17:19:48.208213Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T17:19:48.213975Z",
+          "fixture_marker": "fixture-C",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "alternative-save",
+            "label": "Save preferences",
+            "expanded": null
+          },
+          "visible_text": "Synthetic fixture C · Preferences\n\nSave preferences now\n\nMore saving options\nSave preferences\n\nPreferences saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic fixture C · Preferences\" [level=1]\n  - paragraph: Save preferences now\n  - group:\n    - text: More saving options\n    - button \"Save preferences\"\n  - status: Preferences saved.",
+          "assertion_text": "Preferences saved.",
+          "completed": true,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "pointer_reference": null,
+  "potential_blocker": null,
+  "observations": [
+    "Recorded keyboard sequence reproduced in a clean context."
+  ],
+  "limitations": [
+    "Keyboard exploration was bounded. Untried paths remain unknown.",
+    "The body digest identifies one received HTML response."
+  ],
+  "model_replies": [
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.418,
+      "prompt_tokens": 546,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Space\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.399,
+      "prompt_tokens": 600,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.402,
+      "prompt_tokens": 655,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.417,
+      "prompt_tokens": 703,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.484,
+      "prompt_tokens": 766,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.406,
+      "prompt_tokens": 818,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    }
+  ]
+}

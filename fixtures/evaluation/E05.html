@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Synthetic display density</title>
+<main><h1>Synthetic display density</h1><p>Density: Compact. Keyboard shortcut: Escape saves the current density.</p>
+<span id="density-save" style="cursor:pointer">Save display density</span>
+<button id="density-about">About density</button><output id="density-report">Density unsaved.</output></main>
+<script>const save = () => { document.querySelector("#density-report").textContent = "Compact density saved."; };
+document.querySelector("#density-save").onclick = save;
+document.addEventListener("keydown", (event) => { if (event.key === "Escape") save(); });</script></html>

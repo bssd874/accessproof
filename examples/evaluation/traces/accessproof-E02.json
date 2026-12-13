@@ -1,0 +1,688 @@
+{
+  "schema_version": "0.6",
+  "run_id": "9171ffce-b89f-410f-b568-c4cc6d4c9822",
+  "timestamp": "2026-12-12T18:05:06.110864Z",
+  "claim": {
+    "claim_id": "synthetic-E02-keyboard",
+    "source_excerpt": "Synthetic claim: the named preference workflow provides keyboard operation.",
+    "criterion_id": "2.1.1",
+    "product_version": "1.0",
+    "scope": "E02",
+    "exceptions": [],
+    "task_description": "Enable the weekly digest, then save notification settings.",
+    "success_assertion": "DIGEST_SAVED",
+    "reviewer_confirmation": {
+      "reviewer": "Synthetic evaluation scope",
+      "interpretation_confirmed": true
+    }
+  },
+  "fixture": {
+    "fixture_id": "E02",
+    "version": "1.0",
+    "sha256": "f86c46ba3f98d58a5539c0732d70c2974254231ef980c324d86eafa341880dbf"
+  },
+  "planner": "ollama/accessproof-gemma4b:latest",
+  "action_limit": 10,
+  "time_limit_s": 60.0,
+  "duration_s": 5.656,
+  "browser_version": "160.0.8195.19",
+  "termination": "ACTION_BUDGET",
+  "verdict": "INCONCLUSIVE",
+  "reason": "ACTION_BUDGET",
+  "failure_detail": null,
+  "original": {
+    "fixture": {
+      "fixture_id": "E02",
+      "version": "1.0",
+      "sha256": "f86c46ba3f98d58a5539c0732d70c2974254231ef980c324d86eafa341880dbf"
+    },
+    "resource": {
+      "sha256": "f86c46ba3f98d58a5539c0732d70c2974254231ef980c324d86eafa341880dbf",
+      "size_bytes": 669
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:05:00.970901Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+      "assertion_text": "Digest settings unchanged.",
+      "completed": false,
+      "reference_control_id": "",
+      "reference_control_label": "",
+      "reference_control_visible": false,
+      "reference_control_tab_index": null
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:05:01.409107Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:01.415866Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:01.794929Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:01.800687Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:02.187078Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:02.193796Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "INPUT",
+            "element_id": "weekly",
+            "label": "Enable weekly digest",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:02.588429Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:02.594828Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "INPUT",
+            "element_id": "weekly",
+            "label": "Enable weekly digest",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:03.056084Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:03.062633Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "",
+            "label": "Save notification settings",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:03.456299Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:03.462162Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "",
+            "label": "Save notification settings",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:03.971648Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:03.979255Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "",
+            "label": "Save notification settings",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:04.580861Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:04.587270Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:05.198207Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowDown"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:05.204286Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:05.853421Z",
+        "action": {
+          "kind": "press",
+          "value": "Shift+Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:05.860722Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "",
+            "label": "Save notification settings",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "replay": {
+    "fixture": {
+      "fixture_id": "E02",
+      "version": "1.0",
+      "sha256": "f86c46ba3f98d58a5539c0732d70c2974254231ef980c324d86eafa341880dbf"
+    },
+    "resource": {
+      "sha256": "f86c46ba3f98d58a5539c0732d70c2974254231ef980c324d86eafa341880dbf",
+      "size_bytes": 669
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:05:05.962544Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+      "assertion_text": "Digest settings unchanged.",
+      "completed": false,
+      "reference_control_id": "",
+      "reference_control_label": "",
+      "reference_control_visible": false,
+      "reference_control_tab_index": null
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:05:05.962593Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:05.968643Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:05.968707Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:05.974825Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:05.974878Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:05.980404Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "INPUT",
+            "element_id": "weekly",
+            "label": "Enable weekly digest",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:05.980456Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:05.986219Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "INPUT",
+            "element_id": "weekly",
+            "label": "Enable weekly digest",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:05.986273Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:05.993239Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "",
+            "label": "Save notification settings",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:05.993296Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:05.997818Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "",
+            "label": "Save notification settings",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:05.997865Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:06.002762Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "",
+            "label": "Save notification settings",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:06.002812Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:06.008768Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:06.008830Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowDown"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:06.017363Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:06.017425Z",
+        "action": {
+          "kind": "press",
+          "value": "Shift+Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:06.023862Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "",
+            "label": "Save notification settings",
+            "expanded": null
+          },
+          "visible_text": "Synthetic notification settings\nEmail frequency\n Enable weekly digest\nSave notification settings\n\nDigest settings unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic notification settings\" [level=1]\n  - group \"Email frequency\":\n    - text: Email frequency\n    - checkbox \"Enable weekly digest\"\n    - text: Enable weekly digest\n  - button \"Save notification settings\"\n  - status: Digest settings unchanged.",
+          "assertion_text": "Digest settings unchanged.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "pointer_reference": null,
+  "potential_blocker": null,
+  "observations": [
+    "Recorded keyboard sequence reproduced in a clean context."
+  ],
+  "limitations": [
+    "Keyboard exploration was bounded. Untried paths remain unknown.",
+    "The body digest identifies one received HTML response."
+  ],
+  "model_replies": [
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.437,
+      "prompt_tokens": 566,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Space\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.378,
+      "prompt_tokens": 621,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.386,
+      "prompt_tokens": 677,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.394,
+      "prompt_tokens": 718,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.46,
+      "prompt_tokens": 780,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.393,
+      "prompt_tokens": 820,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Space\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.509,
+      "prompt_tokens": 880,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.601,
+      "prompt_tokens": 893,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"ArrowDown\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.61,
+      "prompt_tokens": 898,
+      "completion_tokens": 14,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Shift+Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.648,
+      "prompt_tokens": 902,
+      "completion_tokens": 15,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    }
+  ]
+}

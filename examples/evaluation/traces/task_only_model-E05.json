@@ -1,0 +1,167 @@
+{
+  "schema_version": "0.6",
+  "run_id": "3661077c-b75a-4383-9a71-37acf629b043",
+  "timestamp": "2026-12-12T18:05:25.892036Z",
+  "claim": {
+    "claim_id": "synthetic-E05-keyboard",
+    "source_excerpt": "Synthetic claim: the named preference workflow provides keyboard operation.",
+    "criterion_id": "2.1.1",
+    "product_version": "1.0",
+    "scope": "E05",
+    "exceptions": [],
+    "task_description": "Save the current compact display density.",
+    "success_assertion": "DENSITY_SAVED",
+    "reviewer_confirmation": {
+      "reviewer": "Synthetic evaluation scope",
+      "interpretation_confirmed": true
+    }
+  },
+  "fixture": {
+    "fixture_id": "E05",
+    "version": "1.0",
+    "sha256": "dcd7f00e6e2b2cae5143729d6fabe65976621ce6d874fec64b1800dcba459a0f"
+  },
+  "planner": "ollama/task-only/accessproof-gemma4b:latest",
+  "action_limit": 10,
+  "time_limit_s": 60.0,
+  "duration_s": 1.131,
+  "browser_version": "160.0.8195.19",
+  "termination": "COMPLETED",
+  "verdict": "NO_ISSUE_OBSERVED",
+  "reason": "The scoped assertion succeeded on keyboard input and replay.",
+  "failure_detail": null,
+  "original": {
+    "fixture": {
+      "fixture_id": "E05",
+      "version": "1.0",
+      "sha256": "dcd7f00e6e2b2cae5143729d6fabe65976621ce6d874fec64b1800dcba459a0f"
+    },
+    "resource": {
+      "sha256": "dcd7f00e6e2b2cae5143729d6fabe65976621ce6d874fec64b1800dcba459a0f",
+      "size_bytes": 673
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:05:25.272464Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic display density\n\nDensity: Compact. Keyboard shortcut: Escape saves the current density.\n\nSave display density About densityDensity unsaved.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic display density\" [level=1]\n  - paragraph: \"Density: Compact. Keyboard shortcut: Escape saves the current density.\"\n  - text: Save display density\n  - button \"About density\"\n  - status: Density unsaved.",
+      "assertion_text": "Density unsaved.",
+      "completed": false,
+      "reference_control_id": "density-save",
+      "reference_control_label": "Save display density",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:05:25.681148Z",
+        "action": {
+          "kind": "press",
+          "value": "Escape"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:25.689325Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic display density\n\nDensity: Compact. Keyboard shortcut: Escape saves the current density.\n\nSave display density About densityCompact density saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic display density\" [level=1]\n  - paragraph: \"Density: Compact. Keyboard shortcut: Escape saves the current density.\"\n  - text: Save display density\n  - button \"About density\"\n  - status: Compact density saved.",
+          "assertion_text": "Compact density saved.",
+          "completed": true,
+          "reference_control_id": "density-save",
+          "reference_control_label": "Save display density",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "replay": {
+    "fixture": {
+      "fixture_id": "E05",
+      "version": "1.0",
+      "sha256": "dcd7f00e6e2b2cae5143729d6fabe65976621ce6d874fec64b1800dcba459a0f"
+    },
+    "resource": {
+      "sha256": "dcd7f00e6e2b2cae5143729d6fabe65976621ce6d874fec64b1800dcba459a0f",
+      "size_bytes": 673
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:05:25.807898Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic display density\n\nDensity: Compact. Keyboard shortcut: Escape saves the current density.\n\nSave display density About densityDensity unsaved.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic display density\" [level=1]\n  - paragraph: \"Density: Compact. Keyboard shortcut: Escape saves the current density.\"\n  - text: Save display density\n  - button \"About density\"\n  - status: Density unsaved.",
+      "assertion_text": "Density unsaved.",
+      "completed": false,
+      "reference_control_id": "density-save",
+      "reference_control_label": "Save display density",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:05:25.807947Z",
+        "action": {
+          "kind": "press",
+          "value": "Escape"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:25.814295Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic display density\n\nDensity: Compact. Keyboard shortcut: Escape saves the current density.\n\nSave display density About densityCompact density saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic display density\" [level=1]\n  - paragraph: \"Density: Compact. Keyboard shortcut: Escape saves the current density.\"\n  - text: Save display density\n  - button \"About density\"\n  - status: Compact density saved.",
+          "assertion_text": "Compact density saved.",
+          "completed": true,
+          "reference_control_id": "density-save",
+          "reference_control_label": "Save display density",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "pointer_reference": null,
+  "potential_blocker": null,
+  "observations": [
+    "Recorded keyboard sequence reproduced in a clean context.",
+    "The configured reference control was visible with a negative tab index."
+  ],
+  "limitations": [
+    "Keyboard exploration was bounded. Untried paths remain unknown.",
+    "The body digest identifies one received HTML response."
+  ],
+  "model_replies": [
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Escape\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.408,
+      "prompt_tokens": 519,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    }
+  ]
+}

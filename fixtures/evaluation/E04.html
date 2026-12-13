@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Synthetic privacy setting</title>
+<main><h1>Synthetic privacy setting</h1><section aria-label="Visibility">
+<form id="privacy"><fieldset><legend>Profile visibility</legend>
+<label><input type="radio" name="visibility" value="private" checked>Private</label>
+<label><input type="radio" name="visibility" value="public">Public</label></fieldset>
+<input type="submit" value="Confirm visibility"></form><output id="privacy-report">Visibility not confirmed.</output></section></main>
+<script>document.querySelector("#privacy").onsubmit = (event) => {
+  event.preventDefault();
+  if (new FormData(event.currentTarget).get("visibility") === "private") {
+    document.querySelector("#privacy-report").textContent = "Private visibility confirmed.";
+  }
+};</script></html>

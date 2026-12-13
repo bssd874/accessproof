@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>A · Synthetic preferences fixture</title>
+<main id="fixture-A">
+  <h1>Synthetic fixture A · Preferences</h1>
+  <button id="save" type="button">Save preferences</button>
+  <label for="note">Optional note</label>
+  <input id="note">
+  <p id="status" role="status">Preferences pending.</p>
+</main>
+<script>
+document.querySelector('#save').addEventListener('click', () => {
+  document.querySelector('#status').textContent = 'Preferences saved.';
+});
+</script>
+</html>

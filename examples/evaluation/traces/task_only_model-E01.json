@@ -1,0 +1,688 @@
+{
+  "schema_version": "0.6",
+  "run_id": "596d39a2-9219-4e74-b31d-7c06b88ea722",
+  "timestamp": "2026-12-12T18:04:51.673998Z",
+  "claim": {
+    "claim_id": "synthetic-E01-keyboard",
+    "source_excerpt": "Synthetic claim: the named preference workflow provides keyboard operation.",
+    "criterion_id": "2.1.1",
+    "product_version": "1.0",
+    "scope": "E01",
+    "exceptions": [],
+    "task_description": "Apply the selected dusk theme.",
+    "success_assertion": "THEME_APPLIED",
+    "reviewer_confirmation": {
+      "reviewer": "Synthetic evaluation scope",
+      "interpretation_confirmed": true
+    }
+  },
+  "fixture": {
+    "fixture_id": "E01",
+    "version": "1.0",
+    "sha256": "835358c7d50218391bbf0edbd5d45385812c4f49b0318201ead80753835a602e"
+  },
+  "planner": "ollama/task-only/accessproof-gemma4b:latest",
+  "action_limit": 10,
+  "time_limit_s": 60.0,
+  "duration_s": 5.806,
+  "browser_version": "160.0.8195.19",
+  "termination": "ACTION_BUDGET",
+  "verdict": "INCONCLUSIVE",
+  "reason": "ACTION_BUDGET",
+  "failure_detail": null,
+  "original": {
+    "fixture": {
+      "fixture_id": "E01",
+      "version": "1.0",
+      "sha256": "835358c7d50218391bbf0edbd5d45385812c4f49b0318201ead80753835a602e"
+    },
+    "resource": {
+      "sha256": "835358c7d50218391bbf0edbd5d45385812c4f49b0318201ead80753835a602e",
+      "size_bytes": 514
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:04:46.324581Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+      "assertion_text": "Theme unapplied.",
+      "completed": false,
+      "reference_control_id": "",
+      "reference_control_label": "",
+      "reference_control_visible": false,
+      "reference_control_tab_index": null
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:04:47.053705Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:47.061501Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:47.465299Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:47.472226Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:47.889634Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowDown"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:47.896050Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:48.353624Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowUp"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:48.359433Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:48.865492Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowRight"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:48.870829Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:49.385424Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowLeft"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:49.390989Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:49.871669Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:49.877759Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "instructions",
+            "label": "Show instructions",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:50.343453Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:50.350523Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "instructions",
+            "label": "Show instructions",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:50.884767Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:50.890792Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "instructions",
+            "label": "Show instructions",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:51.413308Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowDown"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:51.418986Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "instructions",
+            "label": "Show instructions",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "replay": {
+    "fixture": {
+      "fixture_id": "E01",
+      "version": "1.0",
+      "sha256": "835358c7d50218391bbf0edbd5d45385812c4f49b0318201ead80753835a602e"
+    },
+    "resource": {
+      "sha256": "835358c7d50218391bbf0edbd5d45385812c4f49b0318201ead80753835a602e",
+      "size_bytes": 514
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:04:51.531740Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+      "assertion_text": "Theme unapplied.",
+      "completed": false,
+      "reference_control_id": "",
+      "reference_control_label": "",
+      "reference_control_visible": false,
+      "reference_control_tab_index": null
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:04:51.531789Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:51.538589Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:51.538648Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:51.544684Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:51.544743Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowDown"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:51.550758Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:51.550815Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowUp"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:51.555733Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:51.555777Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowRight"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:51.560129Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:51.560173Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowLeft"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:51.564492Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:51.564542Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:51.569414Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "instructions",
+            "label": "Show instructions",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:51.569459Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:51.574558Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "instructions",
+            "label": "Show instructions",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:51.574607Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:51.578674Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "instructions",
+            "label": "Show instructions",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:51.578714Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowDown"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:51.582692Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "instructions",
+            "label": "Show instructions",
+            "expanded": null
+          },
+          "visible_text": "Synthetic theme preference\n\nSelected theme: Dusk\n\nShow instructions Apply selected themeTheme unapplied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic theme preference\" [level=1]\n  - paragraph: \"Selected theme: Dusk\"\n  - button \"Show instructions\"\n  - button \"Apply selected theme\"\n  - status: Theme unapplied.",
+          "assertion_text": "Theme unapplied.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "pointer_reference": null,
+  "potential_blocker": null,
+  "observations": [
+    "Recorded keyboard sequence reproduced in a clean context."
+  ],
+  "limitations": [
+    "Keyboard exploration was bounded. Untried paths remain unknown.",
+    "The body digest identifies one received HTML response."
+  ],
+  "model_replies": [
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.723,
+      "prompt_tokens": 501,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Space\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.403,
+      "prompt_tokens": 556,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"ArrowDown\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.417,
+      "prompt_tokens": 612,
+      "completion_tokens": 14,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"ArrowUp\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.457,
+      "prompt_tokens": 669,
+      "completion_tokens": 14,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"ArrowRight\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.505,
+      "prompt_tokens": 726,
+      "completion_tokens": 14,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"ArrowLeft\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.514,
+      "prompt_tokens": 783,
+      "completion_tokens": 14,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.48,
+      "prompt_tokens": 840,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.465,
+      "prompt_tokens": 796,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Space\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.533,
+      "prompt_tokens": 810,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"ArrowDown\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.522,
+      "prompt_tokens": 823,
+      "completion_tokens": 14,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    }
+  ]
+}

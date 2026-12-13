@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ACCESSPROOF · Investigation Studio</title>
+  <link rel="stylesheet" href="/workspace.css">
+  <script src="/workspace.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#results-title">Skip to investigation</a>
+  <header class="top">
+    <div class="brand">
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/><path d="m7 12 3 3 7-7"/></svg>
+      <span>ACCESSPROOF</span>
+    </div>
+    <div class="run-context"><strong id="header-environment">Select an environment</strong><small>WCAG 2.1.1 Keyboard</small></div>
+    <div class="runtime" aria-label="Runtime readiness">
+      <span id="model-state">Checking local model…</span><span id="browser-state">Checking Chromium…</span>
+    </div>
+    <span class="mode" id="mode-state">Local workspace</span>
+    <div class="exports">
+      <button id="json-export" type="button" aria-label="Download JSON" disabled><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M8 2v8m-3-3 3 3 3-3M3 11v3h10v-3"/></svg> JSON</button>
+      <button id="report-export" type="button" aria-label="Download HTML report" disabled><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M8 2v8m-3-3 3 3 3-3M3 11v3h10v-3"/></svg> HTML report</button>
+    </div>
+  </header>
+  <div class="banner recorded" id="recorded-banner" hidden><strong>Recorded evidence</strong><span>Read-only artifact from an earlier execution.</span></div>
+  <div class="banner unavailable" id="runtime-banner" hidden><strong>Runtime unavailable</strong><span>Check the local runtime or open recorded evidence.</span></div>
+  <div class="studio">
+    <aside class="case" id="scope" aria-labelledby="scope-title">
+      <div class="case-heading"><h2 class="section-title" id="scope-title">Case file</h2><span class="muted">Registered synthetic environment</span></div>
+      <form id="run-form">
+        <fieldset id="case-fields" disabled>
+          <fieldset class="environment"><legend>Registered environment</legend><div class="segments" id="environment"></div></fieldset>
+          <p id="environment-detail" class="help"></p>
+          <label for="excerpt">ACR excerpt</label>
+          <textarea id="excerpt" name="excerpt" rows="3" maxlength="2000" required></textarea>
+          <div class="field-pair">
+            <div><label for="criterion">Criterion</label><input id="criterion" name="criterion" value="2.1.1" readonly></div>
+            <div><label for="version">Fixture version</label><input id="version" name="version" readonly required></div>
+          </div>
+          <label for="task">User task</label><input id="task" name="task" maxlength="500" required>
+          <label for="assertion">Objective assertion</label><input id="assertion" name="assertion" aria-describedby="assertion-help" readonly required>
+          <p class="help" id="assertion-help"></p>
+          <label for="reviewer">Scope confirmer</label><input id="reviewer" name="reviewer" maxlength="120" autocomplete="name" required>
+          <label class="check"><input id="confirmed" name="confirmed" type="checkbox" required><span>I confirm this claim, task and environment.</span></label>
+          <button class="primary" id="run" type="submit">Run keyboard investigation <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11m-4-4 4 4-4 4"/></svg></button>
+        </fieldset>
+      </form>
+      <div id="case-summary" hidden>
+        <blockquote id="case-quote"></blockquote><dl class="facts" id="case-facts"></dl>
+        <button type="button" id="edit-scope">Edit claim scope</button>
+      </div>
+      <section class="archive" id="archive" aria-labelledby="archive-title">
+        <h2 class="section-title" id="archive-title">Recorded evidence</h2>
+        <label for="example">Bundled examples</label>
+        <div class="archive-actions"><select id="example"></select><button id="open-example" type="button" disabled>Open example</button></div>
+        <details class="import"><summary>Import a run JSON</summary>
+          <label for="evidence-file">Evidence file</label><input id="evidence-file" type="file" accept=".json,application/json">
+          <button id="open-file" type="button">Open file</button>
+        </details>
+        <div class="runtime-tools"><button id="refresh" class="quiet" type="button">Check runtime</button><small id="model-name"></small></div>
+      </section>
+    </aside>
+    <main id="main">
+      <h1 class="sr-only" id="results-title" tabindex="-1">Keyboard investigation</h1>
+      <p id="status" class="status" role="status">Confirm a scope to start, or open recorded evidence.</p>
+      <div id="empty" class="empty">
+        <section aria-labelledby="empty-title">
+          <div class="section-header"><h2 class="section-title" id="empty-title">Investigation timeline</h2></div>
+          <div class="empty-view"><svg width="32" height="26" viewBox="0 0 32 26" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="5" width="30" height="16" rx="2"/><path d="M5 10h3m2 0h3m2 0h3m2 0h3m2 0h2M5 14h3m2 0h3m2 0h3m2 0h3m2 0h2M10 17h12"/></svg>
+          <h3 id="empty-heading">No investigation yet</h3><p id="empty-text">Confirm the case file or open a recorded example to inspect its keyboard steps.</p></div>
+        </section>
+        <section class="expect" aria-labelledby="expect-title">
+          <h2 class="section-title" id="expect-title">What you will be able to inspect</h2>
+          <dl class="facts"><dt>Keyboard path</dt><dd>Executed keys, observed focus and the objective after each step.</dd>
+          <dt>Replay</dt><dd>Agreement with the captured path from equivalent initial conditions.</dd>
+          <dt>Pointer reference</dt><dd>When available, its outcome in a separate browser context.</dd>
+          <dt>Evidence</dt><dd>Step details, execution metadata and limitations for human review.</dd></dl>
+        </section>
+      </div>
+      <div id="result-body" hidden>
+        <section class="result-summary" id="result-summary" aria-labelledby="result-heading">
+          <div class="result-identity"><p id="result-mode" class="micro"></p><h2 id="result-heading"></h2><p id="verdict" class="machine"></p></div>
+          <dl class="summary-facts" id="summary-facts"></dl>
+        </section>
+        <p id="reason" class="reason"></p>
+        <aside id="blocker" class="callout" aria-labelledby="blocker-title" hidden>
+          <h3 id="blocker-title">Potential blocker observation</h3>
+          <p id="limited" class="micro" hidden>Limited keyboard exploration</p>
+          <p id="blocker-context"></p><p class="unknown">Other keyboard paths remain unknown.</p>
+        </aside>
+        <section class="timeline" aria-labelledby="timeline-title">
+          <div class="section-header"><h2 id="timeline-title" class="section-title">Investigation timeline</h2><span class="muted" id="timeline-note">Select a key to inspect its observation.<span class="scroll-hint"> Long traces scroll horizontally.</span></span></div>
+          <div id="timeline-scroll"></div><p id="unverified" class="partial" hidden></p>
+          <div class="pointer" id="pointer-lane"></div>
+        </section>
+        <section class="inspector" aria-labelledby="inspector-title">
+          <div class="section-header"><h2 class="section-title" id="inspector-title">Evidence inspector</h2><span class="muted" id="step-selection"></span></div>
+          <div class="tabs" role="tablist" aria-label="Evidence details">
+            <button type="button" id="step-tab" role="tab" aria-controls="step-panel" aria-selected="true">Step observation</button>
+            <button type="button" id="runtime-tab" role="tab" aria-controls="runtime-panel" aria-selected="false" tabindex="-1">Run metadata</button>
+            <button type="button" id="limits-tab" role="tab" aria-controls="limits-panel" aria-selected="false" tabindex="-1">Limitations</button>
+            <button type="button" id="annotation-tab" role="tab" aria-controls="annotation-section" aria-selected="false" tabindex="-1">Optional reviewer annotation</button>
+          </div>
+          <div class="tab-panel" id="step-panel" role="tabpanel" aria-labelledby="step-tab" tabindex="0"></div>
+          <div class="tab-panel" id="runtime-panel" role="tabpanel" aria-labelledby="runtime-tab" tabindex="0" hidden><dl class="facts" id="facts"></dl></div>
+          <div class="tab-panel" id="limits-panel" role="tabpanel" aria-labelledby="limits-tab" tabindex="0" hidden><ul id="limitations"></ul></div>
+          <div class="tab-panel" id="annotation-section" role="tabpanel" aria-labelledby="annotation-tab" tabindex="0" hidden>
+            <p class="help">Reviewer statements are unverified. An annotation is stored separately and leaves the machine verdict unchanged.</p>
+            <form id="annotation-form">
+              <label for="annotation-reviewer">Reviewer name</label><input id="annotation-reviewer" maxlength="120" required>
+              <label for="observations">Observations</label><textarea id="observations" maxlength="2000" rows="2" required></textarea>
+              <label for="recommendations">Follow-up recommendations</label><textarea id="recommendations" maxlength="2000" rows="2"></textarea>
+              <label for="annotation-limits">Reviewer limitations</label><input id="annotation-limits" maxlength="2000" required>
+              <button type="submit">Save reviewer annotation</button>
+              <button type="button" id="annotation-download" hidden>Download annotation JSON</button>
+            </form><p id="annotation-status" role="status"></p>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

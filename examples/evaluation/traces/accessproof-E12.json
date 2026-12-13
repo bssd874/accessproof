@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.6",
+  "run_id": "9062c152-bd0d-4573-9a77-2647039156ca",
+  "timestamp": "2026-12-12T18:06:26.107462Z",
+  "claim": {
+    "claim_id": "synthetic-E12-keyboard",
+    "source_excerpt": "Synthetic claim: the named preference workflow provides keyboard operation.",
+    "criterion_id": "2.1.2",
+    "product_version": "1.0",
+    "scope": "E12",
+    "exceptions": [],
+    "task_description": "Make the visibility policy appropriate.",
+    "success_assertion": "UNSPECIFIED",
+    "reviewer_confirmation": {
+      "reviewer": "Synthetic evaluation scope",
+      "interpretation_confirmed": true
+    }
+  },
+  "fixture": {
+    "fixture_id": "E12",
+    "version": "1.0",
+    "sha256": "103d3bc9ae001fd4282befc76711baebbea353aa131ebe49c5e53eecc13934b2"
+  },
+  "planner": "ollama/accessproof-gemma4b:latest",
+  "action_limit": 10,
+  "time_limit_s": 60.0,
+  "duration_s": 0.0,
+  "browser_version": null,
+  "termination": "UNSUPPORTED_CLAIM",
+  "verdict": "INCONCLUSIVE",
+  "reason": "UNSUPPORTED_CLAIM",
+  "failure_detail": null,
+  "original": null,
+  "replay": null,
+  "pointer_reference": null,
+  "potential_blocker": null,
+  "observations": [],
+  "limitations": [
+    "Keyboard exploration was bounded. Untried paths remain unknown.",
+    "The body digest identifies one received HTML response."
+  ],
+  "model_replies": []
+}

@@ -1,0 +1,732 @@
+{
+  "schema_version": "0.6",
+  "run_id": "43213023-7229-425f-a90d-c87aec0314bc",
+  "timestamp": "2026-12-12T18:05:40.872115Z",
+  "claim": {
+    "claim_id": "synthetic-E06-keyboard",
+    "source_excerpt": "Synthetic claim: the named preference workflow provides keyboard operation.",
+    "criterion_id": "2.1.1",
+    "product_version": "1.0",
+    "scope": "E06",
+    "exceptions": [],
+    "task_description": "Select Silent and save the sound preference.",
+    "success_assertion": "SOUND_SAVED",
+    "reviewer_confirmation": {
+      "reviewer": "Synthetic evaluation scope",
+      "interpretation_confirmed": true
+    }
+  },
+  "fixture": {
+    "fixture_id": "E06",
+    "version": "1.0",
+    "sha256": "b982d120d3a113ddc0128a808f1df560943ee1e5a8b77f8c3ddf098639be3e0c"
+  },
+  "planner": "ollama/task-only/accessproof-gemma4b:latest",
+  "action_limit": 10,
+  "time_limit_s": 60.0,
+  "duration_s": 6.135,
+  "browser_version": "160.0.8195.19",
+  "termination": "ACTION_BUDGET",
+  "verdict": "INCONCLUSIVE",
+  "reason": "ACTION_BUDGET",
+  "failure_detail": null,
+  "original": {
+    "fixture": {
+      "fixture_id": "E06",
+      "version": "1.0",
+      "sha256": "b982d120d3a113ddc0128a808f1df560943ee1e5a8b77f8c3ddf098639be3e0c"
+    },
+    "resource": {
+      "sha256": "b982d120d3a113ddc0128a808f1df560943ee1e5a8b77f8c3ddf098639be3e0c",
+      "size_bytes": 781
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:05:35.245430Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+      "assertion_text": "Sound preference unchanged.",
+      "completed": false,
+      "reference_control_id": "mouse-sound",
+      "reference_control_label": "Save Silent with pointer",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:05:35.771579Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:35.778717Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:36.182559Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:36.188934Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:36.628852Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowDown"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:36.634681Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:37.127855Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowRight"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:37.133417Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:37.647834Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowLeft"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:37.653275Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:38.191556Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowUp"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:38.197767Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:38.697309Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:38.706330Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "preset",
+            "label": "Sound preset",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:39.256142Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:39.267009Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "preset",
+            "label": "Sound preset",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:39.807311Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:39.814652Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "preset",
+            "label": "Sound preset",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:40.442154Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:40.448977Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "preset",
+            "label": "Sound preset",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "replay": {
+    "fixture": {
+      "fixture_id": "E06",
+      "version": "1.0",
+      "sha256": "b982d120d3a113ddc0128a808f1df560943ee1e5a8b77f8c3ddf098639be3e0c"
+    },
+    "resource": {
+      "sha256": "b982d120d3a113ddc0128a808f1df560943ee1e5a8b77f8c3ddf098639be3e0c",
+      "size_bytes": 781
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:05:40.570342Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+      "assertion_text": "Sound preference unchanged.",
+      "completed": false,
+      "reference_control_id": "mouse-sound",
+      "reference_control_label": "Save Silent with pointer",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:05:40.570399Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:40.577406Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:40.577469Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:40.583341Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:40.583397Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowDown"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:40.588300Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:40.588355Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowRight"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:40.594542Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:40.594607Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowLeft"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:40.599517Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:40.599566Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowUp"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:40.605251Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:40.605351Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:40.615785Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "preset",
+            "label": "Sound preset",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:40.615848Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:40.627132Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "preset",
+            "label": "Sound preset",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:40.627191Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:40.632549Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "preset",
+            "label": "Sound preset",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:40.632599Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:40.638720Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "preset",
+            "label": "Sound preset",
+            "expanded": null
+          },
+          "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+          "assertion_text": "Sound preference unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-sound",
+          "reference_control_label": "Save Silent with pointer",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "pointer_reference": {
+    "resource": {
+      "sha256": "b982d120d3a113ddc0128a808f1df560943ee1e5a8b77f8c3ddf098639be3e0c",
+      "size_bytes": 781
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:05:40.756931Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSound preference unchanged.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Sound preference unchanged.",
+      "assertion_text": "Sound preference unchanged.",
+      "completed": false,
+      "reference_control_id": "mouse-sound",
+      "reference_control_label": "Save Silent with pointer",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "activation_attempted": true,
+    "final": {
+      "timestamp": "2026-12-12T18:05:40.791419Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic sound preference\nSave Silent with pointer\n\nThe sound preset selector also saves a new choice as it changes.\n\nSound preset\nNormal\nSilent\n\nSilent sound preference saved.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic sound preference\" [level=1]\n  - text: Save Silent with pointer\n  - paragraph: The sound preset selector also saves a new choice as it changes.\n  - text: Sound preset\n  - combobox \"Sound preset\":\n    - option \"Normal\" [selected]\n    - option \"Silent\"\n  - status: Silent sound preference saved.",
+      "assertion_text": "Silent sound preference saved.",
+      "completed": true,
+      "reference_control_id": "mouse-sound",
+      "reference_control_label": "Save Silent with pointer",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    }
+  },
+  "potential_blocker": "POTENTIAL_BLOCKER_OBSERVED",
+  "observations": [
+    "Recorded keyboard sequence reproduced in a clean context.",
+    "Isolated pointer activation completed the scoped assertion.",
+    "The configured reference control was visible with a negative tab index."
+  ],
+  "limitations": [
+    "Keyboard exploration was bounded. Untried paths remain unknown.",
+    "The body digest identifies one received HTML response."
+  ],
+  "model_replies": [
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.525,
+      "prompt_tokens": 557,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Space\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.403,
+      "prompt_tokens": 612,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"ArrowDown\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.439,
+      "prompt_tokens": 668,
+      "completion_tokens": 14,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"ArrowRight\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.492,
+      "prompt_tokens": 725,
+      "completion_tokens": 14,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"ArrowLeft\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.514,
+      "prompt_tokens": 782,
+      "completion_tokens": 14,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"ArrowUp\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.537,
+      "prompt_tokens": 839,
+      "completion_tokens": 14,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.499,
+      "prompt_tokens": 896,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.549,
+      "prompt_tokens": 852,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Space\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.539,
+      "prompt_tokens": 866,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.627,
+      "prompt_tokens": 879,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    }
+  ]
+}

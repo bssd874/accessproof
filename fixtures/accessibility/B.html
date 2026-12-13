@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>B · Synthetic preferences fixture</title>
+<main id="fixture-B">
+  <h1>Synthetic fixture B · Preferences</h1>
+  <p>
+    <span id="pointer-save" style="padding: 0.25rem; background: #eee; cursor: pointer">
+      Save preferences
+    </span>
+  </p>
+  <button id="help" type="button">Help</button>
+  <button id="cancel" type="button">Cancel</button>
+  <p id="status" role="status">Preferences pending.</p>
+</main>
+<script>
+document.querySelector('#pointer-save').addEventListener('click', () => {
+  document.querySelector('#status').textContent = 'Preferences saved.';
+});
+</script>
+</html>

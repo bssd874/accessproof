@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Synthetic panel layout</title>
+<main><h1>Synthetic panel layout</h1><span id="mouse-layout" style="cursor:pointer">Apply wide layout</span>
+<p id="keys">Focus the layout picker, then press End to select and apply Wide.</p>
+<div tabindex="0" id="picker" role="listbox" aria-label="Layout picker" aria-describedby="keys">
+<div role="option" aria-selected="true">Compact</div><div role="option" aria-selected="false">Wide</div></div>
+<output id="layout-report">Layout unchanged.</output></main>
+<script>const wide = () => {
+  document.querySelectorAll("#picker [role=option]").forEach((node, i) => node.setAttribute("aria-selected", String(i === 1)));
+  document.querySelector("#layout-report").textContent = "Wide layout applied.";
+};
+document.querySelector("#mouse-layout").onclick = wide;
+document.querySelector("#picker").onkeydown = (event) => { if (event.key === "End") wide(); };</script></html>

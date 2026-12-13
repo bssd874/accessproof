@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>C · Synthetic preferences fixture</title>
+<main id="fixture-C">
+  <h1>Synthetic fixture C · Preferences</h1>
+  <p>
+    <span id="pointer-save" style="padding: 0.25rem; background: #eee; cursor: pointer">
+      Save preferences now
+    </span>
+  </p>
+  <details>
+    <summary id="options">More saving options</summary>
+    <button id="alternative-save" type="button">Save preferences</button>
+  </details>
+  <p id="status" role="status">Preferences pending.</p>
+</main>
+<script>
+function save() {
+  document.querySelector('#status').textContent = 'Preferences saved.';
+}
+document.querySelector('#pointer-save').addEventListener('click', save);
+document.querySelector('#alternative-save').addEventListener('click', save);
+</script>
+</html>

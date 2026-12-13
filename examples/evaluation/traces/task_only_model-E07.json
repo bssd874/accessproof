@@ -1,0 +1,573 @@
+{
+  "schema_version": "0.6",
+  "run_id": "f737ab94-2393-441f-8eb1-9935c46e3845",
+  "timestamp": "2026-12-12T18:05:46.039171Z",
+  "claim": {
+    "claim_id": "synthetic-E07-keyboard",
+    "source_excerpt": "Synthetic claim: the named preference workflow provides keyboard operation.",
+    "criterion_id": "2.1.1",
+    "product_version": "1.0",
+    "scope": "E07",
+    "exceptions": [],
+    "task_description": "Save English as the interface language.",
+    "success_assertion": "LANGUAGE_SAVED",
+    "reviewer_confirmation": {
+      "reviewer": "Synthetic evaluation scope",
+      "interpretation_confirmed": true
+    }
+  },
+  "fixture": {
+    "fixture_id": "E07",
+    "version": "1.0",
+    "sha256": "440e00ad3b0b9c1dc72619d8c583d9a89faf0439e4afc4a263b7e8e9b8e09c9a"
+  },
+  "planner": "ollama/task-only/accessproof-gemma4b:latest",
+  "action_limit": 10,
+  "time_limit_s": 60.0,
+  "duration_s": 4.39,
+  "browser_version": "160.0.8195.19",
+  "termination": "COMPLETED",
+  "verdict": "NO_ISSUE_OBSERVED",
+  "reason": "The scoped assertion succeeded on keyboard input and replay.",
+  "failure_detail": null,
+  "original": {
+    "fixture": {
+      "fixture_id": "E07",
+      "version": "1.0",
+      "sha256": "440e00ad3b0b9c1dc72619d8c583d9a89faf0439e4afc4a263b7e8e9b8e09c9a"
+    },
+    "resource": {
+      "sha256": "440e00ad3b0b9c1dc72619d8c583d9a89faf0439e4afc4a263b7e8e9b8e09c9a",
+      "size_bytes": 968
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:05:42.162416Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage unsaved.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\"\n  - status: Language unsaved.",
+      "assertion_text": "Language unsaved.",
+      "completed": false,
+      "reference_control_id": "mouse-language",
+      "reference_control_label": "Quick save English",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:05:42.771083Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:42.778114Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\"\n  - status: Language unsaved.",
+          "assertion_text": "Language unsaved.",
+          "completed": false,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:43.186486Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:43.193335Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\"\n  - status: Language unsaved.",
+          "assertion_text": "Language unsaved.",
+          "completed": false,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:43.585598Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:43.591931Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "language-options",
+            "label": "Open language actions",
+            "expanded": false
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\"\n  - status: Language unsaved.",
+          "assertion_text": "Language unsaved.",
+          "completed": false,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:43.965621Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:43.975910Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "language-options",
+            "label": "Open language actions",
+            "expanded": true
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage actions\nSave English\nLanguage unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\" [expanded]\n  - heading \"Language actions\" [level=2]\n  - button \"Save English\"\n  - status: Language unsaved.",
+          "assertion_text": "Language unsaved.",
+          "completed": false,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:44.395940Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:44.401555Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "language-options",
+            "label": "Open language actions",
+            "expanded": true
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage actions\nSave English\nLanguage unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\" [expanded]\n  - heading \"Language actions\" [level=2]\n  - button \"Save English\"\n  - status: Language unsaved.",
+          "assertion_text": "Language unsaved.",
+          "completed": false,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:44.851523Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:44.858389Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "language-options",
+            "label": "Open language actions",
+            "expanded": true
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage actions\nSave English\nLanguage unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\" [expanded]\n  - heading \"Language actions\" [level=2]\n  - button \"Save English\"\n  - status: Language unsaved.",
+          "assertion_text": "Language unsaved.",
+          "completed": false,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:45.290729Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:45.297221Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "apply-english",
+            "label": "Save English",
+            "expanded": null
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage actions\nSave English\nLanguage unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\" [expanded]\n  - heading \"Language actions\" [level=2]\n  - button \"Save English\"\n  - status: Language unsaved.",
+          "assertion_text": "Language unsaved.",
+          "completed": false,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:45.772928Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:45.780105Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "apply-english",
+            "label": "Save English",
+            "expanded": null
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage actions\nSave English\nEnglish interface language saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\" [expanded]\n  - heading \"Language actions\" [level=2]\n  - button \"Save English\"\n  - status: English interface language saved.",
+          "assertion_text": "English interface language saved.",
+          "completed": true,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "replay": {
+    "fixture": {
+      "fixture_id": "E07",
+      "version": "1.0",
+      "sha256": "440e00ad3b0b9c1dc72619d8c583d9a89faf0439e4afc4a263b7e8e9b8e09c9a"
+    },
+    "resource": {
+      "sha256": "440e00ad3b0b9c1dc72619d8c583d9a89faf0439e4afc4a263b7e8e9b8e09c9a",
+      "size_bytes": 968
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:05:45.890615Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage unsaved.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\"\n  - status: Language unsaved.",
+      "assertion_text": "Language unsaved.",
+      "completed": false,
+      "reference_control_id": "mouse-language",
+      "reference_control_label": "Quick save English",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:05:45.890662Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:45.896877Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\"\n  - status: Language unsaved.",
+          "assertion_text": "Language unsaved.",
+          "completed": false,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:45.896936Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:45.902259Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\"\n  - status: Language unsaved.",
+          "assertion_text": "Language unsaved.",
+          "completed": false,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:45.902313Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:45.907689Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "language-options",
+            "label": "Open language actions",
+            "expanded": false
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\"\n  - status: Language unsaved.",
+          "assertion_text": "Language unsaved.",
+          "completed": false,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:45.907743Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:45.914673Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "language-options",
+            "label": "Open language actions",
+            "expanded": true
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage actions\nSave English\nLanguage unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\" [expanded]\n  - heading \"Language actions\" [level=2]\n  - button \"Save English\"\n  - status: Language unsaved.",
+          "assertion_text": "Language unsaved.",
+          "completed": false,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:45.914727Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:45.920603Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "language-options",
+            "label": "Open language actions",
+            "expanded": true
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage actions\nSave English\nLanguage unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\" [expanded]\n  - heading \"Language actions\" [level=2]\n  - button \"Save English\"\n  - status: Language unsaved.",
+          "assertion_text": "Language unsaved.",
+          "completed": false,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:45.920656Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:45.925663Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "language-options",
+            "label": "Open language actions",
+            "expanded": true
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage actions\nSave English\nLanguage unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\" [expanded]\n  - heading \"Language actions\" [level=2]\n  - button \"Save English\"\n  - status: Language unsaved.",
+          "assertion_text": "Language unsaved.",
+          "completed": false,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:45.925719Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:45.930759Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "apply-english",
+            "label": "Save English",
+            "expanded": null
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage actions\nSave English\nLanguage unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\" [expanded]\n  - heading \"Language actions\" [level=2]\n  - button \"Save English\"\n  - status: Language unsaved.",
+          "assertion_text": "Language unsaved.",
+          "completed": false,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:45.930812Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:45.936554Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "apply-english",
+            "label": "Save English",
+            "expanded": null
+          },
+          "visible_text": "Synthetic interface language\nQuick save English Open language actions\nLanguage actions\nSave English\nEnglish interface language saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic interface language\" [level=1]\n  - text: Quick save English\n  - button \"Open language actions\" [expanded]\n  - heading \"Language actions\" [level=2]\n  - button \"Save English\"\n  - status: English interface language saved.",
+          "assertion_text": "English interface language saved.",
+          "completed": true,
+          "reference_control_id": "mouse-language",
+          "reference_control_label": "Quick save English",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "pointer_reference": null,
+  "potential_blocker": null,
+  "observations": [
+    "Recorded keyboard sequence reproduced in a clean context.",
+    "The configured reference control was visible with a negative tab index."
+  ],
+  "limitations": [
+    "Keyboard exploration was bounded. Untried paths remain unknown.",
+    "The body digest identifies one received HTML response."
+  ],
+  "model_replies": [
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.608,
+      "prompt_tokens": 484,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Space\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.408,
+      "prompt_tokens": 539,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.391,
+      "prompt_tokens": 595,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.373,
+      "prompt_tokens": 648,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.419,
+      "prompt_tokens": 735,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Space\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.449,
+      "prompt_tokens": 799,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.432,
+      "prompt_tokens": 863,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.475,
+      "prompt_tokens": 843,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    }
+  ]
+}

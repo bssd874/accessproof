@@ -1,0 +1,334 @@
+{
+  "schema_version": "0.6",
+  "run_id": "e9cb28b5-e6c0-4a87-9d04-51d5d19eda36",
+  "timestamp": "2026-12-12T18:04:44.327044Z",
+  "claim": {
+    "claim_id": "synthetic-E09-keyboard",
+    "source_excerpt": "Synthetic claim: the named preference workflow provides keyboard operation.",
+    "criterion_id": "2.1.1",
+    "product_version": "1.0",
+    "scope": "E09",
+    "exceptions": [],
+    "task_description": "Apply the displayed low-volume preference.",
+    "success_assertion": "VOLUME_APPLIED",
+    "reviewer_confirmation": {
+      "reviewer": "Synthetic evaluation scope",
+      "interpretation_confirmed": true
+    }
+  },
+  "fixture": {
+    "fixture_id": "E09",
+    "version": "1.0",
+    "sha256": "6af27ddfe03d29b21b8ce2e291c38cb26613e632e3dc1877ec2e4fb4c70f52f2"
+  },
+  "planner": "deterministic/reference-test-only",
+  "action_limit": 10,
+  "time_limit_s": 60.0,
+  "duration_s": 0.824,
+  "browser_version": "160.0.8195.19",
+  "termination": "PLANNER_STOPPED",
+  "verdict": "INCONCLUSIVE",
+  "reason": "PLANNER_STOPPED",
+  "failure_detail": null,
+  "original": {
+    "fixture": {
+      "fixture_id": "E09",
+      "version": "1.0",
+      "sha256": "6af27ddfe03d29b21b8ce2e291c38cb26613e632e3dc1877ec2e4fb4c70f52f2"
+    },
+    "resource": {
+      "sha256": "6af27ddfe03d29b21b8ce2e291c38cb26613e632e3dc1877ec2e4fb4c70f52f2",
+      "size_bytes": 502
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:04:43.983704Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic alert volume\n\nSelected preset: Low\n\nPreview presetApply volume\n\nVolume unchanged.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic alert volume\" [level=1]\n  - paragraph: \"Selected preset: Low\"\n  - button \"Preview preset\"\n  - text: Apply volume\n  - status: Volume unchanged.",
+      "assertion_text": "Volume unchanged.",
+      "completed": false,
+      "reference_control_id": "apply-volume",
+      "reference_control_label": "Apply volume",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:04:43.983815Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:43.990982Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "sample",
+            "label": "Preview preset",
+            "expanded": null
+          },
+          "visible_text": "Synthetic alert volume\n\nSelected preset: Low\n\nPreview presetApply volume\n\nVolume unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic alert volume\" [level=1]\n  - paragraph: \"Selected preset: Low\"\n  - button \"Preview preset\"\n  - text: Apply volume\n  - status: Volume unchanged.",
+          "assertion_text": "Volume unchanged.",
+          "completed": false,
+          "reference_control_id": "apply-volume",
+          "reference_control_label": "Apply volume",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:43.991088Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:43.996709Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "sample",
+            "label": "Preview preset",
+            "expanded": null
+          },
+          "visible_text": "Synthetic alert volume\n\nSelected preset: Low\n\nPreview presetApply volume\n\nVolume unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic alert volume\" [level=1]\n  - paragraph: \"Selected preset: Low\"\n  - button \"Preview preset\"\n  - text: Apply volume\n  - status: Volume unchanged.",
+          "assertion_text": "Volume unchanged.",
+          "completed": false,
+          "reference_control_id": "apply-volume",
+          "reference_control_label": "Apply volume",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:43.996802Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:44.001765Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic alert volume\n\nSelected preset: Low\n\nPreview presetApply volume\n\nVolume unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic alert volume\" [level=1]\n  - paragraph: \"Selected preset: Low\"\n  - button \"Preview preset\"\n  - text: Apply volume\n  - status: Volume unchanged.",
+          "assertion_text": "Volume unchanged.",
+          "completed": false,
+          "reference_control_id": "apply-volume",
+          "reference_control_label": "Apply volume",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "replay": {
+    "fixture": {
+      "fixture_id": "E09",
+      "version": "1.0",
+      "sha256": "6af27ddfe03d29b21b8ce2e291c38cb26613e632e3dc1877ec2e4fb4c70f52f2"
+    },
+    "resource": {
+      "sha256": "6af27ddfe03d29b21b8ce2e291c38cb26613e632e3dc1877ec2e4fb4c70f52f2",
+      "size_bytes": 502
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:04:44.107067Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic alert volume\n\nSelected preset: Low\n\nPreview presetApply volume\n\nVolume unchanged.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic alert volume\" [level=1]\n  - paragraph: \"Selected preset: Low\"\n  - button \"Preview preset\"\n  - text: Apply volume\n  - status: Volume unchanged.",
+      "assertion_text": "Volume unchanged.",
+      "completed": false,
+      "reference_control_id": "apply-volume",
+      "reference_control_label": "Apply volume",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:04:44.107112Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:44.112788Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "sample",
+            "label": "Preview preset",
+            "expanded": null
+          },
+          "visible_text": "Synthetic alert volume\n\nSelected preset: Low\n\nPreview presetApply volume\n\nVolume unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic alert volume\" [level=1]\n  - paragraph: \"Selected preset: Low\"\n  - button \"Preview preset\"\n  - text: Apply volume\n  - status: Volume unchanged.",
+          "assertion_text": "Volume unchanged.",
+          "completed": false,
+          "reference_control_id": "apply-volume",
+          "reference_control_label": "Apply volume",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:44.112838Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:44.117250Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BUTTON",
+            "element_id": "sample",
+            "label": "Preview preset",
+            "expanded": null
+          },
+          "visible_text": "Synthetic alert volume\n\nSelected preset: Low\n\nPreview presetApply volume\n\nVolume unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic alert volume\" [level=1]\n  - paragraph: \"Selected preset: Low\"\n  - button \"Preview preset\"\n  - text: Apply volume\n  - status: Volume unchanged.",
+          "assertion_text": "Volume unchanged.",
+          "completed": false,
+          "reference_control_id": "apply-volume",
+          "reference_control_label": "Apply volume",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:04:44.117286Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:04:44.121853Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic alert volume\n\nSelected preset: Low\n\nPreview presetApply volume\n\nVolume unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic alert volume\" [level=1]\n  - paragraph: \"Selected preset: Low\"\n  - button \"Preview preset\"\n  - text: Apply volume\n  - status: Volume unchanged.",
+          "assertion_text": "Volume unchanged.",
+          "completed": false,
+          "reference_control_id": "apply-volume",
+          "reference_control_label": "Apply volume",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "pointer_reference": {
+    "resource": {
+      "sha256": "6af27ddfe03d29b21b8ce2e291c38cb26613e632e3dc1877ec2e4fb4c70f52f2",
+      "size_bytes": 502
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:04:44.216332Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic alert volume\n\nSelected preset: Low\n\nPreview presetApply volume\n\nVolume unchanged.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic alert volume\" [level=1]\n  - paragraph: \"Selected preset: Low\"\n  - button \"Preview preset\"\n  - text: Apply volume\n  - status: Volume unchanged.",
+      "assertion_text": "Volume unchanged.",
+      "completed": false,
+      "reference_control_id": "apply-volume",
+      "reference_control_label": "Apply volume",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "activation_attempted": true,
+    "final": {
+      "timestamp": "2026-12-12T18:04:44.255338Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic alert volume\n\nSelected preset: Low\n\nPreview presetApply volume\n\nLow volume applied.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic alert volume\" [level=1]\n  - paragraph: \"Selected preset: Low\"\n  - button \"Preview preset\"\n  - text: Apply volume\n  - status: Low volume applied.",
+      "assertion_text": "Low volume applied.",
+      "completed": true,
+      "reference_control_id": "apply-volume",
+      "reference_control_label": "Apply volume",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    }
+  },
+  "potential_blocker": "POTENTIAL_BLOCKER_OBSERVED",
+  "observations": [
+    "Recorded keyboard sequence reproduced in a clean context.",
+    "Isolated pointer activation completed the scoped assertion.",
+    "The configured reference control was visible with a negative tab index."
+  ],
+  "limitations": [
+    "Keyboard exploration was bounded. Untried paths remain unknown.",
+    "The body digest identifies one received HTML response."
+  ],
+  "model_replies": [
+    {
+      "content": "{\"kind\":\"press\",\"value\":\"Tab\"}",
+      "model": "deterministic/reference-test-only",
+      "latency_s": 0.0,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "model_manifest_digest": null
+    },
+    {
+      "content": "{\"kind\":\"press\",\"value\":\"Enter\"}",
+      "model": "deterministic/reference-test-only",
+      "latency_s": 0.0,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "model_manifest_digest": null
+    },
+    {
+      "content": "{\"kind\":\"press\",\"value\":\"Tab\"}",
+      "model": "deterministic/reference-test-only",
+      "latency_s": 0.0,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "model_manifest_digest": null
+    },
+    {
+      "content": "{\"kind\":\"stop\",\"value\":\"\"}",
+      "model": "deterministic/reference-test-only",
+      "latency_s": 0.0,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "model_manifest_digest": null
+    }
+  ]
+}

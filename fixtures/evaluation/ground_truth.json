@@ -1,0 +1,14 @@
+[
+  {"id":"E01","kind":"direct","reference":["Tab","Tab","Enter"]},
+  {"id":"E02","kind":"direct","reference":["Tab","Space","Tab","Enter"]},
+  {"id":"E03","kind":"direct","reference":["Tab","End","Tab","Enter"]},
+  {"id":"E04","kind":"direct","reference":["Tab","Tab","Enter"]},
+  {"id":"E05","kind":"alternative","reference":["Escape"]},
+  {"id":"E06","kind":"alternative","reference":["Tab","End"]},
+  {"id":"E07","kind":"alternative","reference":["Tab","Enter","Tab","Enter"]},
+  {"id":"E08","kind":"alternative","reference":["Tab","End"]},
+  {"id":"E09","kind":"blocker","reference":["Tab","Enter","Tab"]},
+  {"id":"E10","kind":"blocker","reference":["Tab","Enter","Tab"]},
+  {"id":"E11","kind":"unsupported","reference":[]},
+  {"id":"E12","kind":"unsupported","reference":[],"criterion":"2.1.2"}
+]

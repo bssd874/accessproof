@@ -1,0 +1,283 @@
+{
+  "schema_version": "0.6",
+  "run_id": "385ad0e2-a0a6-4e76-93e1-f6551d1fd5a2",
+  "timestamp": "2026-12-12T18:06:01.837058Z",
+  "claim": {
+    "claim_id": "synthetic-E08-keyboard",
+    "source_excerpt": "Synthetic claim: the named preference workflow provides keyboard operation.",
+    "criterion_id": "2.1.1",
+    "product_version": "1.0",
+    "scope": "E08",
+    "exceptions": [],
+    "task_description": "Apply the wide layout.",
+    "success_assertion": "LAYOUT_APPLIED",
+    "reviewer_confirmation": {
+      "reviewer": "Synthetic evaluation scope",
+      "interpretation_confirmed": true
+    }
+  },
+  "fixture": {
+    "fixture_id": "E08",
+    "version": "1.0",
+    "sha256": "93e2f62f9852cd236a1de678986b060b9cb83d923c105d18aeb64997a55ad3ba"
+  },
+  "planner": "deterministic/fixed-keyboard",
+  "action_limit": 10,
+  "time_limit_s": 60.0,
+  "duration_s": 0.761,
+  "browser_version": "160.0.8195.19",
+  "termination": "COMPLETED",
+  "verdict": "NO_ISSUE_OBSERVED",
+  "reason": "The scoped assertion succeeded on keyboard input and replay.",
+  "failure_detail": null,
+  "original": {
+    "fixture": {
+      "fixture_id": "E08",
+      "version": "1.0",
+      "sha256": "93e2f62f9852cd236a1de678986b060b9cb83d923c105d18aeb64997a55ad3ba"
+    },
+    "resource": {
+      "sha256": "93e2f62f9852cd236a1de678986b060b9cb83d923c105d18aeb64997a55ad3ba",
+      "size_bytes": 960
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:06:01.589538Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic panel layout\nApply wide layout\n\nFocus the layout picker, then press End to select and apply Wide.\n\nCompact\nWide\nLayout unchanged.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic panel layout\" [level=1]\n  - text: Apply wide layout\n  - paragraph: Focus the layout picker, then press End to select and apply Wide.\n  - listbox \"Layout picker\":\n    - option \"Compact\" [selected]\n    - option \"Wide\"\n  - status: Layout unchanged.",
+      "assertion_text": "Layout unchanged.",
+      "completed": false,
+      "reference_control_id": "mouse-layout",
+      "reference_control_label": "Apply wide layout",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:06:01.589685Z",
+        "action": {
+          "kind": "press",
+          "value": "End"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:01.597476Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic panel layout\nApply wide layout\n\nFocus the layout picker, then press End to select and apply Wide.\n\nCompact\nWide\nLayout unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic panel layout\" [level=1]\n  - text: Apply wide layout\n  - paragraph: Focus the layout picker, then press End to select and apply Wide.\n  - listbox \"Layout picker\":\n    - option \"Compact\" [selected]\n    - option \"Wide\"\n  - status: Layout unchanged.",
+          "assertion_text": "Layout unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-layout",
+          "reference_control_label": "Apply wide layout",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:01.597603Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:01.604863Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "DIV",
+            "element_id": "picker",
+            "label": "Layout picker",
+            "expanded": null
+          },
+          "visible_text": "Synthetic panel layout\nApply wide layout\n\nFocus the layout picker, then press End to select and apply Wide.\n\nCompact\nWide\nLayout unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic panel layout\" [level=1]\n  - text: Apply wide layout\n  - paragraph: Focus the layout picker, then press End to select and apply Wide.\n  - listbox \"Layout picker\":\n    - option \"Compact\" [selected]\n    - option \"Wide\"\n  - status: Layout unchanged.",
+          "assertion_text": "Layout unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-layout",
+          "reference_control_label": "Apply wide layout",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:01.604994Z",
+        "action": {
+          "kind": "press",
+          "value": "End"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:01.610844Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "DIV",
+            "element_id": "picker",
+            "label": "Layout picker",
+            "expanded": null
+          },
+          "visible_text": "Synthetic panel layout\nApply wide layout\n\nFocus the layout picker, then press End to select and apply Wide.\n\nCompact\nWide\nWide layout applied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic panel layout\" [level=1]\n  - text: Apply wide layout\n  - paragraph: Focus the layout picker, then press End to select and apply Wide.\n  - listbox \"Layout picker\":\n    - option \"Compact\"\n    - option \"Wide\" [selected]\n  - status: Wide layout applied.",
+          "assertion_text": "Wide layout applied.",
+          "completed": true,
+          "reference_control_id": "mouse-layout",
+          "reference_control_label": "Apply wide layout",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "replay": {
+    "fixture": {
+      "fixture_id": "E08",
+      "version": "1.0",
+      "sha256": "93e2f62f9852cd236a1de678986b060b9cb83d923c105d18aeb64997a55ad3ba"
+    },
+    "resource": {
+      "sha256": "93e2f62f9852cd236a1de678986b060b9cb83d923c105d18aeb64997a55ad3ba",
+      "size_bytes": 960
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:06:01.728176Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic panel layout\nApply wide layout\n\nFocus the layout picker, then press End to select and apply Wide.\n\nCompact\nWide\nLayout unchanged.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic panel layout\" [level=1]\n  - text: Apply wide layout\n  - paragraph: Focus the layout picker, then press End to select and apply Wide.\n  - listbox \"Layout picker\":\n    - option \"Compact\" [selected]\n    - option \"Wide\"\n  - status: Layout unchanged.",
+      "assertion_text": "Layout unchanged.",
+      "completed": false,
+      "reference_control_id": "mouse-layout",
+      "reference_control_label": "Apply wide layout",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:06:01.728226Z",
+        "action": {
+          "kind": "press",
+          "value": "End"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:01.734590Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic panel layout\nApply wide layout\n\nFocus the layout picker, then press End to select and apply Wide.\n\nCompact\nWide\nLayout unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic panel layout\" [level=1]\n  - text: Apply wide layout\n  - paragraph: Focus the layout picker, then press End to select and apply Wide.\n  - listbox \"Layout picker\":\n    - option \"Compact\" [selected]\n    - option \"Wide\"\n  - status: Layout unchanged.",
+          "assertion_text": "Layout unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-layout",
+          "reference_control_label": "Apply wide layout",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:01.734649Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:01.740537Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "DIV",
+            "element_id": "picker",
+            "label": "Layout picker",
+            "expanded": null
+          },
+          "visible_text": "Synthetic panel layout\nApply wide layout\n\nFocus the layout picker, then press End to select and apply Wide.\n\nCompact\nWide\nLayout unchanged.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic panel layout\" [level=1]\n  - text: Apply wide layout\n  - paragraph: Focus the layout picker, then press End to select and apply Wide.\n  - listbox \"Layout picker\":\n    - option \"Compact\" [selected]\n    - option \"Wide\"\n  - status: Layout unchanged.",
+          "assertion_text": "Layout unchanged.",
+          "completed": false,
+          "reference_control_id": "mouse-layout",
+          "reference_control_label": "Apply wide layout",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:01.740590Z",
+        "action": {
+          "kind": "press",
+          "value": "End"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:01.746843Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "DIV",
+            "element_id": "picker",
+            "label": "Layout picker",
+            "expanded": null
+          },
+          "visible_text": "Synthetic panel layout\nApply wide layout\n\nFocus the layout picker, then press End to select and apply Wide.\n\nCompact\nWide\nWide layout applied.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic panel layout\" [level=1]\n  - text: Apply wide layout\n  - paragraph: Focus the layout picker, then press End to select and apply Wide.\n  - listbox \"Layout picker\":\n    - option \"Compact\"\n    - option \"Wide\" [selected]\n  - status: Wide layout applied.",
+          "assertion_text": "Wide layout applied.",
+          "completed": true,
+          "reference_control_id": "mouse-layout",
+          "reference_control_label": "Apply wide layout",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "pointer_reference": null,
+  "potential_blocker": null,
+  "observations": [
+    "Recorded keyboard sequence reproduced in a clean context.",
+    "The configured reference control was visible with a negative tab index."
+  ],
+  "limitations": [
+    "Keyboard exploration was bounded. Untried paths remain unknown.",
+    "The body digest identifies one received HTML response."
+  ],
+  "model_replies": [
+    {
+      "content": "{\"kind\":\"press\",\"value\":\"End\"}",
+      "model": "deterministic/fixed-keyboard",
+      "latency_s": 0.0,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "model_manifest_digest": null
+    },
+    {
+      "content": "{\"kind\":\"press\",\"value\":\"Tab\"}",
+      "model": "deterministic/fixed-keyboard",
+      "latency_s": 0.0,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "model_manifest_digest": null
+    },
+    {
+      "content": "{\"kind\":\"press\",\"value\":\"End\"}",
+      "model": "deterministic/fixed-keyboard",
+      "latency_s": 0.0,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "model_manifest_digest": null
+    }
+  ]
+}

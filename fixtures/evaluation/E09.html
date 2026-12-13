@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Synthetic alert volume</title>
+<main><h1>Synthetic alert volume</h1><p>Selected preset: Low</p>
+<button id="sample">Preview preset</button><span id="apply-volume" style="cursor:pointer">Apply volume</span>
+<p id="volume-report" role="status">Volume unchanged.</p></main>
+<script>document.querySelector("#apply-volume").onpointerdown = () => {
+  document.querySelector("#volume-report").textContent = "Low volume applied.";
+};</script></html>

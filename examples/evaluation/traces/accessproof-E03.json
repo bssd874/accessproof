@@ -1,0 +1,688 @@
+{
+  "schema_version": "0.6",
+  "run_id": "4d5f460f-50a1-4bb5-9436-c30bc31a6f3b",
+  "timestamp": "2026-12-12T18:05:12.534639Z",
+  "claim": {
+    "claim_id": "synthetic-E03-keyboard",
+    "source_excerpt": "Synthetic claim: the named preference workflow provides keyboard operation.",
+    "criterion_id": "2.1.1",
+    "product_version": "1.0",
+    "scope": "E03",
+    "exceptions": [],
+    "task_description": "Select the ISO date format and save it.",
+    "success_assertion": "DATE_FORMAT_SAVED",
+    "reviewer_confirmation": {
+      "reviewer": "Synthetic evaluation scope",
+      "interpretation_confirmed": true
+    }
+  },
+  "fixture": {
+    "fixture_id": "E03",
+    "version": "1.0",
+    "sha256": "0e0ace258ebca7a7cade0f174551b5ac1d08ee7928b50e89518b7b1acced0172"
+  },
+  "planner": "ollama/accessproof-gemma4b:latest",
+  "action_limit": 10,
+  "time_limit_s": 60.0,
+  "duration_s": 5.674,
+  "browser_version": "160.0.8195.19",
+  "termination": "ACTION_BUDGET",
+  "verdict": "INCONCLUSIVE",
+  "reason": "ACTION_BUDGET",
+  "failure_detail": null,
+  "original": {
+    "fixture": {
+      "fixture_id": "E03",
+      "version": "1.0",
+      "sha256": "0e0ace258ebca7a7cade0f174551b5ac1d08ee7928b50e89518b7b1acced0172"
+    },
+    "resource": {
+      "sha256": "0e0ace258ebca7a7cade0f174551b5ac1d08ee7928b50e89518b7b1acced0172",
+      "size_bytes": 648
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:05:07.368792Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\" [selected]\n      - option \"ISO\"\n    - button \"Save format\"\n    - status: Format not saved.",
+      "assertion_text": "Format not saved.",
+      "completed": false,
+      "reference_control_id": "",
+      "reference_control_label": "",
+      "reference_control_visible": false,
+      "reference_control_tab_index": null
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:05:07.768478Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:07.775373Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\" [selected]\n      - option \"ISO\"\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:08.173298Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:08.179489Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\" [selected]\n      - option \"ISO\"\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:08.537210Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:08.543498Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\" [selected]\n      - option \"ISO\"\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:08.950678Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:08.976589Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\" [selected]\n      - option \"ISO\"\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:09.472210Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:09.481264Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\" [selected]\n      - option \"ISO\"\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:09.960984Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:09.967090Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\" [selected]\n      - option \"ISO\"\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:10.534029Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowDown"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:10.540547Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\"\n      - option \"ISO\" [selected]\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:11.099460Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:11.109714Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\"\n      - option \"ISO\" [selected]\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:11.676151Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:11.683883Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\"\n      - option \"ISO\" [selected]\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:12.284611Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowDown"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:12.290248Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\"\n      - option \"ISO\" [selected]\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "replay": {
+    "fixture": {
+      "fixture_id": "E03",
+      "version": "1.0",
+      "sha256": "0e0ace258ebca7a7cade0f174551b5ac1d08ee7928b50e89518b7b1acced0172"
+    },
+    "resource": {
+      "sha256": "0e0ace258ebca7a7cade0f174551b5ac1d08ee7928b50e89518b7b1acced0172",
+      "size_bytes": 648
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:05:12.397774Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\" [selected]\n      - option \"ISO\"\n    - button \"Save format\"\n    - status: Format not saved.",
+      "assertion_text": "Format not saved.",
+      "completed": false,
+      "reference_control_id": "",
+      "reference_control_label": "",
+      "reference_control_visible": false,
+      "reference_control_tab_index": null
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:05:12.397835Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:12.406335Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\" [selected]\n      - option \"ISO\"\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:12.406401Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:12.413177Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\" [selected]\n      - option \"ISO\"\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:12.413239Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:12.419267Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\" [selected]\n      - option \"ISO\"\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:12.419320Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:12.430213Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\" [selected]\n      - option \"ISO\"\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:12.430265Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:12.435872Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\" [selected]\n      - option \"ISO\"\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:12.435917Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:12.440345Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\" [selected]\n      - option \"ISO\"\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:12.440386Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowDown"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:12.446651Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\"\n      - option \"ISO\" [selected]\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:12.446707Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:12.457092Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\"\n      - option \"ISO\" [selected]\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:12.457180Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:12.462481Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\"\n      - option \"ISO\" [selected]\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:05:12.462537Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowDown"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:05:12.467538Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SELECT",
+            "element_id": "date-style",
+            "label": "Date format",
+            "expanded": null
+          },
+          "visible_text": "Synthetic date formatting\nDate format\nShort\nISO\n Save format\nFormat not saved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic date formatting\" [level=1]\n  - article:\n    - text: Date format\n    - combobox \"Date format\":\n      - option \"Short\"\n      - option \"ISO\" [selected]\n    - button \"Save format\"\n    - status: Format not saved.",
+          "assertion_text": "Format not saved.",
+          "completed": false,
+          "reference_control_id": "",
+          "reference_control_label": "",
+          "reference_control_visible": false,
+          "reference_control_tab_index": null
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "pointer_reference": null,
+  "potential_blocker": null,
+  "observations": [
+    "Recorded keyboard sequence reproduced in a clean context."
+  ],
+  "limitations": [
+    "Keyboard exploration was bounded. Untried paths remain unknown.",
+    "The body digest identifies one received HTML response."
+  ],
+  "model_replies": [
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.399,
+      "prompt_tokens": 568,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Space\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.397,
+      "prompt_tokens": 623,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.357,
+      "prompt_tokens": 679,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.406,
+      "prompt_tokens": 722,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Space\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.495,
+      "prompt_tokens": 785,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.479,
+      "prompt_tokens": 848,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"ArrowDown\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.566,
+      "prompt_tokens": 911,
+      "completion_tokens": 14,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.558,
+      "prompt_tokens": 892,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Space\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.566,
+      "prompt_tokens": 908,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"ArrowDown\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.6,
+      "prompt_tokens": 917,
+      "completion_tokens": 14,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    }
+  ]
+}

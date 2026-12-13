@@ -1,0 +1,125 @@
+{
+  "fixed": {
+    "attempts": 12,
+    "error_rows": 0,
+    "accessible_completed": [
+      7,
+      8
+    ],
+    "alternative_completed": [
+      4,
+      4
+    ],
+    "reproduced_accessible": [
+      7,
+      8
+    ],
+    "replay_matches": [
+      10,
+      10
+    ],
+    "unsupported_abstained": [
+      2,
+      2
+    ],
+    "relevant_flags": [
+      2,
+      2
+    ],
+    "flags_on_accessible": [
+      0,
+      8
+    ],
+    "limited_flags": 0,
+    "incorrect_completion_assertions": 0,
+    "actions": 52,
+    "model_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "supported_median_s": 0.762,
+    "supported_total_s": 7.896,
+    "paid_usd": 0
+  },
+  "task_only_model": {
+    "attempts": 12,
+    "error_rows": 0,
+    "accessible_completed": [
+      5,
+      8
+    ],
+    "alternative_completed": [
+      3,
+      4
+    ],
+    "reproduced_accessible": [
+      5,
+      8
+    ],
+    "replay_matches": [
+      10,
+      10
+    ],
+    "unsupported_abstained": [
+      2,
+      2
+    ],
+    "relevant_flags": [
+      2,
+      2
+    ],
+    "flags_on_accessible": [
+      1,
+      8
+    ],
+    "limited_flags": 0,
+    "incorrect_completion_assertions": 0,
+    "actions": 79,
+    "model_calls": 79,
+    "input_tokens": 56314,
+    "output_tokens": 1051,
+    "supported_median_s": 5.431,
+    "supported_total_s": 45.38,
+    "paid_usd": 0
+  },
+  "accessproof": {
+    "attempts": 12,
+    "error_rows": 0,
+    "accessible_completed": [
+      4,
+      8
+    ],
+    "alternative_completed": [
+      3,
+      4
+    ],
+    "reproduced_accessible": [
+      4,
+      8
+    ],
+    "replay_matches": [
+      10,
+      10
+    ],
+    "unsupported_abstained": [
+      2,
+      2
+    ],
+    "relevant_flags": [
+      2,
+      2
+    ],
+    "flags_on_accessible": [
+      1,
+      8
+    ],
+    "limited_flags": 0,
+    "incorrect_completion_assertions": 0,
+    "actions": 83,
+    "model_calls": 83,
+    "input_tokens": 63405,
+    "output_tokens": 1102,
+    "supported_median_s": 5.505,
+    "supported_total_s": 47.53,
+    "paid_usd": 0
+  }
+}

@@ -1,0 +1,732 @@
+{
+  "schema_version": "0.6",
+  "run_id": "dc47414e-68cd-4704-9179-b278814d8fc2",
+  "timestamp": "2026-12-12T18:06:20.664046Z",
+  "claim": {
+    "claim_id": "synthetic-E10-keyboard",
+    "source_excerpt": "Synthetic claim: the named preference workflow provides keyboard operation.",
+    "criterion_id": "2.1.1",
+    "product_version": "1.0",
+    "scope": "E10",
+    "exceptions": [],
+    "task_description": "Save the large caption size.",
+    "success_assertion": "CAPTIONS_SAVED",
+    "reviewer_confirmation": {
+      "reviewer": "Synthetic evaluation scope",
+      "interpretation_confirmed": true
+    }
+  },
+  "fixture": {
+    "fixture_id": "E10",
+    "version": "1.0",
+    "sha256": "1db0fb51bf8362012fc1d2561ff04635849b60553abe76f2efeba620bebbced3"
+  },
+  "planner": "ollama/task-only/accessproof-gemma4b:latest",
+  "action_limit": 10,
+  "time_limit_s": 60.0,
+  "duration_s": 5.524,
+  "browser_version": "160.0.8195.19",
+  "termination": "ACTION_BUDGET",
+  "verdict": "INCONCLUSIVE",
+  "reason": "ACTION_BUDGET",
+  "failure_detail": null,
+  "original": {
+    "fixture": {
+      "fixture_id": "E10",
+      "version": "1.0",
+      "sha256": "1db0fb51bf8362012fc1d2561ff04635849b60553abe76f2efeba620bebbced3"
+    },
+    "resource": {
+      "sha256": "1db0fb51bf8362012fc1d2561ff04635849b60553abe76f2efeba620bebbced3",
+      "size_bytes": 519
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:06:15.623637Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic caption size\nCaption sample\nSave large captions\nCaption size unsaved.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group: Caption sample\n  - text: Save large captions\n  - status: Caption size unsaved.",
+      "assertion_text": "Caption size unsaved.",
+      "completed": false,
+      "reference_control_id": "caption-chip",
+      "reference_control_label": "Save large captions",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:06:16.223325Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:16.229716Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group: Caption sample\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:16.632692Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:16.640701Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group: Caption sample\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:17.006623Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:17.013480Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SUMMARY",
+            "element_id": "",
+            "label": "Caption sample",
+            "expanded": false
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group: Caption sample\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:17.363587Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:17.371169Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SUMMARY",
+            "element_id": "",
+            "label": "Caption sample",
+            "expanded": true
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\n\nExample subtitle.\n\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group:\n    - text: Caption sample\n    - paragraph: Example subtitle.\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:17.771593Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:17.777297Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\n\nExample subtitle.\n\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group:\n    - text: Caption sample\n    - paragraph: Example subtitle.\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:18.201343Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:18.207275Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\n\nExample subtitle.\n\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group:\n    - text: Caption sample\n    - paragraph: Example subtitle.\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:18.637266Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:18.642946Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\n\nExample subtitle.\n\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group:\n    - text: Caption sample\n    - paragraph: Example subtitle.\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:19.139675Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:19.146373Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SUMMARY",
+            "element_id": "",
+            "label": "Caption sample",
+            "expanded": true
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\n\nExample subtitle.\n\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group:\n    - text: Caption sample\n    - paragraph: Example subtitle.\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:19.638503Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowDown"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:19.644733Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SUMMARY",
+            "element_id": "",
+            "label": "Caption sample",
+            "expanded": true
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\n\nExample subtitle.\n\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group:\n    - text: Caption sample\n    - paragraph: Example subtitle.\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:20.246538Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowUp"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:20.251880Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SUMMARY",
+            "element_id": "",
+            "label": "Caption sample",
+            "expanded": true
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\n\nExample subtitle.\n\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group:\n    - text: Caption sample\n    - paragraph: Example subtitle.\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "replay": {
+    "fixture": {
+      "fixture_id": "E10",
+      "version": "1.0",
+      "sha256": "1db0fb51bf8362012fc1d2561ff04635849b60553abe76f2efeba620bebbced3"
+    },
+    "resource": {
+      "sha256": "1db0fb51bf8362012fc1d2561ff04635849b60553abe76f2efeba620bebbced3",
+      "size_bytes": 519
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:06:20.361077Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic caption size\nCaption sample\nSave large captions\nCaption size unsaved.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group: Caption sample\n  - text: Save large captions\n  - status: Caption size unsaved.",
+      "assertion_text": "Caption size unsaved.",
+      "completed": false,
+      "reference_control_id": "caption-chip",
+      "reference_control_label": "Save large captions",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "steps": [
+      {
+        "timestamp": "2026-12-12T18:06:20.361122Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:20.366262Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group: Caption sample\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:20.366312Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:20.371517Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group: Caption sample\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:20.371569Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:20.376508Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SUMMARY",
+            "element_id": "",
+            "label": "Caption sample",
+            "expanded": false
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group: Caption sample\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:20.376555Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:20.382249Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SUMMARY",
+            "element_id": "",
+            "label": "Caption sample",
+            "expanded": true
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\n\nExample subtitle.\n\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group:\n    - text: Caption sample\n    - paragraph: Example subtitle.\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:20.382303Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:20.387466Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\n\nExample subtitle.\n\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group:\n    - text: Caption sample\n    - paragraph: Example subtitle.\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:20.387520Z",
+        "action": {
+          "kind": "press",
+          "value": "Enter"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:20.391821Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\n\nExample subtitle.\n\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group:\n    - text: Caption sample\n    - paragraph: Example subtitle.\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:20.391871Z",
+        "action": {
+          "kind": "press",
+          "value": "Space"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:20.397225Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "BODY",
+            "element_id": "",
+            "label": "",
+            "expanded": null
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\n\nExample subtitle.\n\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group:\n    - text: Caption sample\n    - paragraph: Example subtitle.\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:20.397278Z",
+        "action": {
+          "kind": "press",
+          "value": "Tab"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:20.402411Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SUMMARY",
+            "element_id": "",
+            "label": "Caption sample",
+            "expanded": true
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\n\nExample subtitle.\n\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group:\n    - text: Caption sample\n    - paragraph: Example subtitle.\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:20.402464Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowDown"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:20.406935Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SUMMARY",
+            "element_id": "",
+            "label": "Caption sample",
+            "expanded": true
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\n\nExample subtitle.\n\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group:\n    - text: Caption sample\n    - paragraph: Example subtitle.\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      },
+      {
+        "timestamp": "2026-12-12T18:06:20.406979Z",
+        "action": {
+          "kind": "press",
+          "value": "ArrowUp"
+        },
+        "observation": {
+          "timestamp": "2026-12-12T18:06:20.411041Z",
+          "fixture_marker": "",
+          "focus": {
+            "tag": "SUMMARY",
+            "element_id": "",
+            "label": "Caption sample",
+            "expanded": true
+          },
+          "visible_text": "Synthetic caption size\nCaption sample\n\nExample subtitle.\n\nSave large captions\nCaption size unsaved.",
+          "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group:\n    - text: Caption sample\n    - paragraph: Example subtitle.\n  - text: Save large captions\n  - status: Caption size unsaved.",
+          "assertion_text": "Caption size unsaved.",
+          "completed": false,
+          "reference_control_id": "caption-chip",
+          "reference_control_label": "Save large captions",
+          "reference_control_visible": true,
+          "reference_control_tab_index": -1
+        }
+      }
+    ],
+    "unverified_action": null
+  },
+  "pointer_reference": {
+    "resource": {
+      "sha256": "1db0fb51bf8362012fc1d2561ff04635849b60553abe76f2efeba620bebbced3",
+      "size_bytes": 519
+    },
+    "initial": {
+      "timestamp": "2026-12-12T18:06:20.553885Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic caption size\nCaption sample\nSave large captions\nCaption size unsaved.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group: Caption sample\n  - text: Save large captions\n  - status: Caption size unsaved.",
+      "assertion_text": "Caption size unsaved.",
+      "completed": false,
+      "reference_control_id": "caption-chip",
+      "reference_control_label": "Save large captions",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    },
+    "activation_attempted": true,
+    "final": {
+      "timestamp": "2026-12-12T18:06:20.590548Z",
+      "fixture_marker": "",
+      "focus": {
+        "tag": "BODY",
+        "element_id": "",
+        "label": "",
+        "expanded": null
+      },
+      "visible_text": "Synthetic caption size\nCaption sample\nSave large captions\nLarge captions saved.",
+      "aria_snapshot": "- main:\n  - heading \"Synthetic caption size\" [level=1]\n  - group: Caption sample\n  - text: Save large captions\n  - status: Large captions saved.",
+      "assertion_text": "Large captions saved.",
+      "completed": true,
+      "reference_control_id": "caption-chip",
+      "reference_control_label": "Save large captions",
+      "reference_control_visible": true,
+      "reference_control_tab_index": -1
+    }
+  },
+  "potential_blocker": "POTENTIAL_BLOCKER_OBSERVED",
+  "observations": [
+    "Recorded keyboard sequence reproduced in a clean context.",
+    "Isolated pointer activation completed the scoped assertion.",
+    "The configured reference control was visible with a negative tab index."
+  ],
+  "limitations": [
+    "Keyboard exploration was bounded. Untried paths remain unknown.",
+    "The body digest identifies one received HTML response."
+  ],
+  "model_replies": [
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.599,
+      "prompt_tokens": 487,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Space\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.402,
+      "prompt_tokens": 543,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.365,
+      "prompt_tokens": 600,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.349,
+      "prompt_tokens": 644,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.4,
+      "prompt_tokens": 710,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Enter\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.423,
+      "prompt_tokens": 753,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Space\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.429,
+      "prompt_tokens": 810,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"Tab\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.496,
+      "prompt_tokens": 819,
+      "completion_tokens": 13,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"ArrowDown\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.491,
+      "prompt_tokens": 818,
+      "completion_tokens": 14,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    },
+    {
+      "content": "{\"kind\": \"press\", \"value\": \"ArrowUp\"}",
+      "model": "accessproof-gemma4b:latest",
+      "latency_s": 0.601,
+      "prompt_tokens": 828,
+      "completion_tokens": 14,
+      "model_manifest_digest": "2b51b4d250b91447b6fe25935d29bb60d05bbdd546e8d2cfcec95dcd5d62ea08"
+    }
+  ]
+}

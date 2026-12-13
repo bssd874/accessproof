@@ -1,0 +1,14 @@
+[
+  {"id":"E01","title":"Theme choice","task":"Apply the selected dusk theme.","objective":{"code":"THEME_APPLIED","selector":"#theme-feedback","pending":"Theme unapplied.","success":"Dusk theme applied."}},
+  {"id":"E02","title":"Digest opt-in","task":"Enable the weekly digest, then save notification settings.","objective":{"code":"DIGEST_SAVED","selector":"#digest-feedback","pending":"Digest settings unchanged.","success":"Weekly digest enabled."}},
+  {"id":"E03","title":"Date format","task":"Select the ISO date format and save it.","objective":{"code":"DATE_FORMAT_SAVED","selector":"#date-report","pending":"Format not saved.","success":"ISO date format saved."}},
+  {"id":"E04","title":"Profile visibility","task":"Confirm the selected private profile visibility.","objective":{"code":"VISIBILITY_CONFIRMED","selector":"#privacy-report","pending":"Visibility not confirmed.","success":"Private visibility confirmed."}},
+  {"id":"E05","title":"Density shortcut","task":"Save the current compact display density.","objective":{"code":"DENSITY_SAVED","selector":"#density-report","pending":"Density unsaved.","success":"Compact density saved."},"pointer_selector":"#density-save"},
+  {"id":"E06","title":"Sound selector","task":"Select Silent and save the sound preference.","objective":{"code":"SOUND_SAVED","selector":"#sound-report","pending":"Sound preference unchanged.","success":"Silent sound preference saved."},"pointer_selector":"#mouse-sound"},
+  {"id":"E07","title":"Language panel","task":"Save English as the interface language.","objective":{"code":"LANGUAGE_SAVED","selector":"#language-report","pending":"Language unsaved.","success":"English interface language saved."},"pointer_selector":"#mouse-language"},
+  {"id":"E08","title":"Layout picker","task":"Apply the wide layout.","objective":{"code":"LAYOUT_APPLIED","selector":"#layout-report","pending":"Layout unchanged.","success":"Wide layout applied."},"pointer_selector":"#mouse-layout"},
+  {"id":"E09","title":"Notification slider","task":"Apply the displayed low-volume preference.","objective":{"code":"VOLUME_APPLIED","selector":"#volume-report","pending":"Volume unchanged.","success":"Low volume applied."},"pointer_selector":"#apply-volume"},
+  {"id":"E10","title":"Caption chip","task":"Save the large caption size.","objective":{"code":"CAPTIONS_SAVED","selector":"#caption-report","pending":"Caption size unsaved.","success":"Large captions saved."},"pointer_selector":"#caption-chip"},
+  {"id":"E11","title":"Unspecified sync","task":"Prepare synchronization for use.","objective":null},
+  {"id":"E12","title":"Ambiguous permissions claim","task":"Make the visibility policy appropriate.","objective":null}
+]
