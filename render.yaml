@@ -5,7 +5,6 @@ services:
     plan: free
     autoDeployTrigger: "off"
     healthCheckPath: /healthz
-    maxShutdownDelaySeconds: 75
     envVars:
       - key: ACCESSPROOF_MODEL_PROVIDER
         value: gemini
