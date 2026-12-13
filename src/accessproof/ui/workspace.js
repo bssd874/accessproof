@@ -27,7 +27,8 @@ async function request(path, data) {
   };
   const response = await fetch(path, options);
   if (!response.ok) {
-    const body = await response.json();
+    const body = await response.clone().json().catch(() => ({}));
+    if (path === "/api/run" && [429, 503].includes(response.status) && body.evidence) return response;
     throw new Error(body.error || "The workspace request failed.");
   }
   return response;
@@ -48,7 +49,9 @@ async function readiness() {
   }
   try {
     const detail = await (await request("/api/readiness")).json();
-    indicators[0].textContent = detail.model_ready ? "Local model responded" : "Local model unavailable";
+    const gemini = detail.provider === "gemini";
+    indicators[0].textContent = gemini ? (detail.model_ready ? "Google Gemini API configured" : "Google Gemini API unavailable")
+      : (detail.model_ready ? "Local model responded" : "Local model unavailable");
     indicators[0].className = detail.model_ready ? "ready" : "offline";
     indicators[1].textContent = detail.browser ? "Chromium " + detail.browser : "Chromium unavailable";
     indicators[1].className = detail.browser ? "ready" : "offline";
@@ -293,9 +296,13 @@ function present(packet) {
   pick("annotation-status").textContent = "";
   pick("annotation-tab").hidden = packet.recorded;
   selectTab(pick("step-tab"));
-  mode(packet.recorded ? "Recorded evidence" : "Live investigation", packet.recorded ? "recorded" : "live");
+  const cloud = packet.execution === "cloud";
+  const preflight = cloud && ["UNSUPPORTED_CLAIM", "REVIEW_REQUIRED"].includes(evidence.termination);
+  mode(packet.recorded ? "Recorded evidence" : preflight ? "Cloud preflight" : cloud ? "Cloud live execution" : "Local execution",
+    packet.recorded ? "recorded" : "live");
   pick("recorded-banner").hidden = !packet.recorded;
-  pick("result-mode").textContent = packet.recorded ? "RECORDED EVIDENCE — NOT LIVE EXECUTION" : "LIVE INVESTIGATION";
+  pick("result-mode").textContent = packet.recorded ? "RECORDED EVIDENCE — NOT LIVE EXECUTION" :
+    preflight ? "CLOUD PREFLIGHT · NO MODEL OR BROWSER EXECUTION" : cloud ? "CLOUD LIVE EXECUTION" : "LIVE INVESTIGATION";
   pick("result-heading").textContent = complete ? "Keyboard path demonstrated" : "Investigation inconclusive";
   pick("result-summary").classList.toggle("complete", complete);
   pick("verdict").textContent = evidence.verdict;
@@ -348,7 +355,7 @@ function present(packet) {
   pick("empty").hidden = true;
   pick("json-export").disabled = false;
   pick("report-export").disabled = false;
-  showStatus(packet.recorded ? "Recorded evidence opened." : "Local investigation finished.");
+  showStatus(packet.recorded ? "Recorded evidence opened." : cloud ? "Cloud investigation finished." : "Local investigation finished.");
   pick("results-title").focus({preventScroll: true});
   if (matchMedia("(max-width: 800px)").matches) pick("main").scrollIntoView();
   else window.scrollTo(0, 0);
@@ -500,6 +507,13 @@ pick("annotation-download").addEventListener("click", () => {
 async function initialize() {
   try {
     config = await (await request("/api/config")).json();
+    if (config.provider === "gemini") {
+      pick("cloud-privacy").hidden = false;
+      pick("excerpt").readOnly = true;
+      pick("task").readOnly = true;
+      pick("runtime-help").textContent = "Check Gemini and Chromium readiness or open recorded evidence.";
+      mode("Cloud workspace");
+    }
     for (const item of config.workflows) {
       const label = node("label", item.id);
       const radio = document.createElement("input");

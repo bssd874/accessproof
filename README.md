@@ -1,4 +1,6 @@
-# ACCESSPROOF V2.2
+# ACCESSPROOF V2.3 Cloud Live
+
+V2.3 adds a protected Google Gemini gateway as a separate post-hackathon release. The competition artifacts, local Ollama mode, recorded showcase and V2.2 benchmark have separate provenance. [V2.3 setup, reviewer access and Render Free deployment](docs/CLOUD_LIVE.md)
 
 **Don't trust accessibility claims. Test them.**
 

@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: accessproof-gemini-v23
+    runtime: docker
+    plan: free
+    autoDeployTrigger: "off"
+    healthCheckPath: /healthz
+    maxShutdownDelaySeconds: 75
+    envVars:
+      - key: ACCESSPROOF_MODEL_PROVIDER
+        value: gemini
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: ACCESSPROOF_DAILY_MODEL_CALLS
+        value: "40"
+      - key: ACCESSPROOF_FREE_TIER_CONFIRMED
+        sync: false
+      - key: ACCESSPROOF_REVIEWER_PASSWORD
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false

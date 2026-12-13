@@ -6,7 +6,7 @@ from .schemas import Evidence, Trace
 
 
 def render_report(evidence: Evidence, review: ReviewAssessment | None = None, *,
-                  recorded: bool = False) -> str:
+                  recorded: bool = False, cloud_live: bool = False) -> str:
     detail = exploration_summary(evidence)
 
     def safe(value: object) -> str:
@@ -58,6 +58,7 @@ def render_report(evidence: Evidence, review: ReviewAssessment | None = None, *,
         "<main><header><p class='origin'>ACCESSPROOF · WCAG 2.1.1 Keyboard</p>"
         "<h1>Investigation evidence</h1><p>Synthetic, registered local environment.</p>"
         + ("<p class='origin recorded'>RECORDED EVIDENCE — NOT LIVE EXECUTION</p>" if recorded
+           else "<p class='origin'>Origin · current Gemini gateway run</p>" if cloud_live
            else "<p class='origin'>Origin · current local workspace run</p>")
         + "</header>"
         + f"<h2>{safe(evidence.verdict)}</h2><p>{safe(evidence.reason)}</p>"

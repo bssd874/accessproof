@@ -16,7 +16,7 @@
     </div>
     <div class="run-context"><strong id="header-environment">Select an environment</strong><small>WCAG 2.1.1 Keyboard</small></div>
     <div class="runtime" aria-label="Runtime readiness">
-      <span id="model-state">Checking local model…</span><span id="browser-state">Checking Chromium…</span>
+      <span id="model-state">Checking inference provider…</span><span id="browser-state">Checking Chromium…</span>
     </div>
     <span class="mode" id="mode-state">Local workspace</span>
     <div class="exports">
@@ -25,7 +25,7 @@
     </div>
   </header>
   <div class="banner recorded" id="recorded-banner" hidden><strong>Recorded evidence</strong><span>Read-only artifact from an earlier execution.</span></div>
-  <div class="banner unavailable" id="runtime-banner" hidden><strong>Runtime unavailable</strong><span>Check the local runtime or open recorded evidence.</span></div>
+  <div class="banner unavailable" id="runtime-banner" hidden><strong>Runtime unavailable</strong><span id="runtime-help">Check the runtime or open recorded evidence.</span></div>
   <div class="studio">
     <aside class="case" id="scope" aria-labelledby="scope-title">
       <div class="case-heading"><h2 class="section-title" id="scope-title">Case file</h2><span class="muted">Registered synthetic environment</span></div>
@@ -44,6 +44,7 @@
           <p class="help" id="assertion-help"></p>
           <label for="reviewer">Scope confirmer</label><input id="reviewer" name="reviewer" maxlength="120" autocomplete="name" required>
           <label class="check"><input id="confirmed" name="confirmed" type="checkbox" required><span>I confirm this claim, task and environment.</span></label>
+          <p id="cloud-privacy" class="help" hidden>Cloud investigations send the registered synthetic claim and browser observations to Google Gemini. Reviewer names and annotations are excluded from model requests.</p>
           <button class="primary" id="run" type="submit">Run keyboard investigation <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11m-4-4 4 4-4 4"/></svg></button>
         </fieldset>
       </form>
