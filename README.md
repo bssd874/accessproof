@@ -8,6 +8,8 @@ ACCESSPROOF is a local accessibility investigation agent for specialists, consul
 
 *Production capture of a local run against a synthetic fixture. The keyboard objective remained pending and the isolated pointer reference completed.*
 
+[Open the recorded evidence showcase](https://bssd874.github.io/accessproof/) for the four curated reports and JSON examples. The public site serves static evidence. Use the local workspace for live investigations.
+
 ## Workflow
 
 1. Select a registered synthetic workflow. Confirm its ACR excerpt, task, version, WCAG 2.1.1 Keyboard criterion, and fixed objective.
