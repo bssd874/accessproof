@@ -153,7 +153,15 @@ class BrowserSession:
 
 @asynccontextmanager
 async def browser_runtime() -> AsyncIterator[Browser]:
+    if os.environ.get("ACCESSPROOF_BROWSER_PACKAGE") == "vercel" or os.environ.get("VERCEL") == "1":
+        from .chromium_package import packaged_browser
+
+        async with packaged_browser() as browser:
+            yield browser
+        return
     executable = os.environ.get("ACCESSPROOF_CHROMIUM_EXECUTABLE")
+    if not executable or executable == "auto":
+        executable = None
     async with async_playwright() as playwright:
         browser = await playwright.chromium.launch(
             executable_path=executable,

@@ -1,4 +1,8 @@
-# ACCESSPROOF V2.3 Cloud Live
+# ACCESSPROOF V2.4 Vercel Native Edition
+
+V2.4 is a separate post-hackathon release. It runs the Studio in a Python ASGI function with PostgreSQL-backed reviewer sessions, quotas, leases, evidence and annotations. [Production access and verification](docs/VERCEL_NATIVE_RELEASE.md) · [V2.4 architecture and Preview procedure](docs/VERCEL_NATIVE.md) · [Local verification and security report](docs/VERCEL_NATIVE_SECURITY.md)
+
+## V2.3 release history
 
 V2.3 adds a protected Google Gemini gateway as a separate post-hackathon release. The competition artifacts, local Ollama mode, recorded showcase and V2.2 benchmark have separate provenance. [V2.3 setup, reviewer access and Render Free deployment](docs/CLOUD_LIVE.md)
 

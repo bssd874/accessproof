@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "fastapi",
+  "fluid": true,
+  "functions": {
+    "app.py": {
+      "maxDuration": 90,
+      "includeFiles": "{src/accessproof/**,vendor/chromium/**,fixtures/accessibility/[ABCD].html,examples/evidence/[ABCD].json}",
+      "excludeFiles": "{.env*,**/.env*,.git/**,artifacts/**,tests/**,scripts/**,migrations/**,design/**,docs/**,examples/evaluation/**,fixtures/evaluation/**,**/__pycache__/**}"
+    }
+  }
+}

@@ -71,7 +71,7 @@ class GeminiPlanner:
             "remaining_actions": remaining,
         }
         try:
-            if not self._charge():
+            if not await asyncio.to_thread(self._charge):
                 raise ModelFailure(QUOTA_EXHAUSTED)
         except OSError:
             raise ModelFailure(INFERENCE_UNAVAILABLE) from None
